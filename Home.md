@@ -2,12 +2,12 @@ Welcome to the Official wiki of **[BetterRTP](https://www.spigotmc.org/resources
 
 This wiki will help how to setup the plugin and more!
 
-## Resources 
+## Resources ##
    * [Config](Config): Learn the configuration file.
    * [Economy](Economy): View all the economy settings
    * [Permissions](Permissions): View the full list of permissions
 
-##Other Files
+## Other Files ##
    * [All Files](All): View every default file
 
 <p align="center">
