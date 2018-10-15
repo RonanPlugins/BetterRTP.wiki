@@ -1,4 +1,4 @@
-Here's the full config file and it's description of each section! Need the default file? Get it [here](../files/config.yml))
+Here's the full config file and it's description of each section! Need the default file? Get it [here](files/config.yml)
 
 ## Summary ##
 - [Language-File](#language-file)
@@ -11,7 +11,7 @@ Here's the full config file and it's description of each section! Need the defau
 
 ---
 ### Language-File ###
-Set the language, accessible at the [lang](../files/All) file  
+Set the language, accessible at the [lang](All) file  
 
 ---
 ### Settings ###  
