@@ -2,7 +2,8 @@
 ***
 ## Resources ##
    * [Config](Config)
-   * [Permissions](Permissions)
+   * [Economy](Economy)
 ***
 ## Other Files ##
+   * [Permissions](Permissions)
    * [All Files](All)

@@ -5,9 +5,9 @@ This wiki will help how to setup the plugin and more!
 ## Resources ##
    * [Config](Config): Learn the configuration file.
    * [Economy](Economy): View all the economy settings
-   * [Permissions](Permissions): View the full list of permissions
 
 ## Other Files ##
+   * [Permissions](Permissions): View the full list of permissions
    * [All Files](All): View every default file
 
 <p align="center">
