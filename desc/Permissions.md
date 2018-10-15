@@ -3,7 +3,7 @@ Here's the full list of permissions with their descriptions!
 ---
 ### Tip ###
 The "chidlren" node means what other permissions are also included in the parent permission
-Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
+Just add "betterrtp.*" get give a player ALL permission to the plugin :)
 
 
 ```yaml
