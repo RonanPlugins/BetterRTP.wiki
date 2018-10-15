@@ -1,8 +1,8 @@
 * [Home](Home)
 ***
-## Resources
+## Resources ##
    * [Config](Config)
    * [Permissions](Permissions)
 ***
-##Other Files
+## Other Files ##
    * [All Files](All)
