@@ -1,7 +1,7 @@
 <p align="center">
-  <b><i><a href="https://github.com/SuperRonanCraft/AdvancedModreq/issues">If you have a suggestion, please make an issue!</a></i></b></p>
+  <b><i><a href="../issues">If you have a suggestion, please make an issue!</a></i></b></p>
 <p align="center">
-  <a href="https://www.spigotmc.org/resources/40528/">Thank you for viewing the Wiki for AdvancedModreq!</a>
+  <a href="https://www.spigotmc.org/resources/40528/">Thank you for viewing the Wiki for BetterRTP!</a>
 </p>
 <p align="center"><i>
   <a>Did this wiki help you out? Please give it a <b>Star</b> so I know it's getting use!</a></i>
