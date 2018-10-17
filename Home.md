@@ -11,5 +11,6 @@ This wiki will help how to setup the plugin and more!
    * [All Files](All): View every default file
 
 <p align="center">
-  <b>Wiki is a work in progress!</b>
+  <b>Chat with us on Discord</b><br/>
+  <a href="https://discord.gg/011FSqSDe1KB4C1hX"><img src="https://img.shields.io/discord/182633513474850818.svg" alt="Discord" /></a>
 </p>
