@@ -42,4 +42,4 @@ permissions:
     betterrtp.updater:
         description: Get notification on new updates
         default: op
-        ```
+```
