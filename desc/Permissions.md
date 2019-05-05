@@ -11,11 +11,14 @@ permissions:
     betterrtp.*:
         children:
             betterrtp.use: true
+            betterrtp.world: true
             betterrtp.world.*: true
             betterrtp.bypass.*: true
             betterrtp.player: true
             betterrtp.reload: true
             betterrtp.updater: true
+    betterrtp.world:
+        description: RTP into other worlds
     betterrtp.world.*:
         description: RTP in all enabled worlds
     betterrtp.world.<world>:
@@ -30,6 +33,8 @@ permissions:
         default: true
     betterrtp.player:
         description: RTP another player
+    betterrtp.biome:
+        description: RTP to specific biomes
     betterrtp.bypass.cooldown:
         description: Bypass cooldowns
     betterrtp.bypass.delay:
