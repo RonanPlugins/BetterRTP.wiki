@@ -1,15 +1,15 @@
 Messages:
   Prefix: '&7[&6BetterRTP&7] '
-  ## Placeholders! %x% %y% and %z% are the x, y, and z coordinates that the player is being teleported to! #
-  Success:
-    Paid: '&aYou have been tp''d to&7 x=%x% y=%y% z=%z% for &c$%price%&7!'
-    Bypass: '&aYou have been tp''d to&7 x=%x% y=%y% z=%z%'
+  Success: ## Placeholders! %x% %y% and %z% are the x, y, and z coordinates that the player is being teleported to! #
+    Paid: '&aYou have been tp''d to&7 x=%x% y=%y% z=%z% for &c$%price%&7 in &f%attempts% &7attempts!'
+    Bypass: '&aYou have been tp''d to&7 x=%x% y=%y% z=%z% in &f%attempts% &7attempts'
   Failed:
     Price: '&cCould not rtp because of insufficent funds! &7You must have atleast $%price% &7to rtp!'
     NotSafe: '&cCould not find safe spot within %attempts% attempts! &7You were not RTP''d!'
   Other:
-    Success: '&a%player% has been tp''d to&7 x=%x% y=%y% z=%z%'
+    Success: '&a%player% has been tp''d to&7 x=%x% y=%y% z=%z% in &f%attempts% &7attempts!'
     NotSafe: '&cCould not find safe spot within %attempts% attempts! &7%player% was not rtp''d!'
+    Biome: '&cSeems like the biome&7 %biome%&c does not exist! &7Try using the tab list!'
   Reload: '&eConfig reloaded successfully!'
   NoPermission:
     Basic: '&cSorry! &7You don''t have permission to use this command!'
@@ -23,6 +23,7 @@ Messages:
   Moved: '&cYou have moved! &7RTP was cancelled!'
   NotExist: '&cLooks like the world &7%world% &cdoesn''t exist!'
   Already: '&cWhoops! &7Looks like you are already rtp''ing, have some patience!'
+  Sign: '&7Command sign has been created! &7Command is... ''&f/rtp %command%&7'''
 
 Titles:
   Enabled: true
@@ -36,23 +37,25 @@ Titles:
     ## Setting to also send the chat message, ignores the Enabled setting
     SendChatMessage: true
     ## Both support %player% %x% %y% and %z% placeholders
-    Title: '&6BetterRTP by SRC'
+    Title: '&6BetterRTP by SRC &7(%attempts%)'
     Subtitle: '&fTeleporting to x=%x% y=%y% z=%z%'
 
 Help:
   List:
-    - '&e&m------&r &6&lBetterRTP &8| &7Help &e&m------'
-    - ' &7- &e/%command% &7- Randomly teleports you!'
-    - ' &7- &e/%command% help &7- Shows help list'
+  - '&e&m------&r &6&lBetterRTP &8| &7Help &e&m------'
+  - ' &7- &e/%command% &7- Randomly teleports you!'
+  - ' &7- &e/%command% help &7- Shows help list'
   ##If the player has permission to rtp another player, this message will be added under the list!
-  Player: ' &7- &e/%command% player <player> [world] &7- Randomly teleport another player'
-  World: ' &7- &e/%command% world <world> &7- Randomly teleport in another world'
+  Player: ' &7- &e/%command% player <player> [world] [biome1, biome2...] &7- Randomly teleport another player'
+  World: ' &7- &e/%command% world <world> [biome1, biome2...] &7- Randomly teleport in another world'
   ##If the player has permission to reload the plugin this message will be added under the list!
+  Biome: ' &7- &e/%command% biome <biome1, biome2...> &7- Randomly teleport withing these biomes'
   Reload: ' &7- &e/%command% reload &7- Reloads the plugin'
 
 Usage:
-  Player: '&cUsage&7: /%command% player <player> [world]'
-  World: '&cUsage&7: /%command% world <world>'
+  Player: '&cUsage&7: /%command% player <player> [world] [biome1, biome2]'
+  World: '&cUsage&7: /%command% world <world> [biome1, biome2...]'
+  Biome: '&cUsage&7: /%command% biome <biome1, biome2...>'
 
 Sounds:
   Enabled: true
