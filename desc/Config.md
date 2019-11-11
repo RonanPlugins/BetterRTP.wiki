@@ -92,13 +92,13 @@ Value Type: List of Sections Keys
 Default Value:
 ```yaml
 CustomWorlds:
-  world:
+  - world:
     UseWorldBorder: false
     MaxRadius: 1000
     MinRadius: 100
     CenterX: 0
     CenterZ: 0
-  world_nether:
+  - world_nether:
     MaxRadius: 100000
     MinRadius: 1000
     CenterX: 123
