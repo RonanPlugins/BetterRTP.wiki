@@ -55,22 +55,22 @@ DisabledWorlds:
 ## Worlds you want to have a custom min/max and spawn center in #
 ## [MaxRadius] and [MinRadius] MUST be positive! These cannot be equal to each other!
 CustomWorlds:
-  world:
-    UseWorldBorder: false
-    ## If UseWorldBorder is true, everything will be ignored EXEPT "MinRadius"!
-    MaxRadius: 1000
-    MinRadius: 100
-    CenterX: 0
-    CenterZ: 0
-  nether:
-    MaxRadius: 100000
-    MinRadius: 1000
-    CenterX: 123
-    CenterZ: -123
-    ## Biomes are optional, but useful! More biomes: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html
-    Biomes:
-      - 'desert'
-      - 'forest'
+  - _world:
+      UseWorldBorder: false
+      ## If UseWorldBorder is true, everything will be ignored EXCEPT "MinRadius"!
+      MaxRadius: 1000
+      MinRadius: 100
+      CenterX: 0
+      CenterZ: 0
+  - _world_nether:
+      MaxRadius: 100000
+      MinRadius: 1000
+      CenterX: 123
+      CenterZ: -123
+      ## Biomes are optional, but useful! More biomes: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html
+      Biomes:
+        - 'desert'
+        - 'forest'
 
 ## Override a world and rtp a player executing the command in one world, to another (will disable world)
 Override:

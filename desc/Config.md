@@ -92,20 +92,20 @@ Value Type: List of Sections Keys
 Default Value:
 ```yaml
 CustomWorlds:
-  - world:
-    UseWorldBorder: false
-    MaxRadius: 1000
-    MinRadius: 100
-    CenterX: 0
-    CenterZ: 0
-  - world_nether:
-    MaxRadius: 100000
-    MinRadius: 1000
-    CenterX: 123
-    CenterZ: -123
-    Biomes:
-      - 'desert'
-      - 'forest'
+  - _world:
+      UseWorldBorder: false
+      MaxRadius: 1000
+      MinRadius: 100
+      CenterX: 0
+      CenterZ: 0
+  - _world_nether:
+      MaxRadius: 100000
+      MinRadius: 1000
+      CenterX: 123
+      CenterZ: -123
+      Biomes:
+        - 'desert'
+        - 'forest'
 ```
   
 ### Override ###
