@@ -28,8 +28,8 @@ Basic plugin settings that can be disabled/changed
     The amount of time \(in seconds\) someone without the 'betterrtp.bypass.cooldown' permission must wait before rtp'ing again.  
     ```yaml
     Cooldown:
-        Enabled: true
-        Time: 60
+      Enabled: true
+      Time: 60
     ```
 * #### Delay ####
     Delay time someone types /rtp, to actually rtp'ing  
