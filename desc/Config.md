@@ -7,7 +7,8 @@ Here's the full config file and it's description of each section! Need the defau
 - [BlacklistedBlocks](#blacklistedblocks)
 - [DiabledWorlds](#disabledworlds)
 - [CustomWorlds](#customworlds)
-- [Override](#override)
+- [Overrides](#overrides)
+- [WorldType](#worldtype)
 
 ---
 ### Language-File ###
@@ -80,25 +81,25 @@ Info: A list of worlds to NOT allowed BetterRTP to function, only [overriding](#
 Value Type: List  
 Default Value:
 ```yaml
-DiabledWorlds:
-  - world_nether
+DisabledWorlds:
+  - prison
   - creative
 ```
 
 ### CustomWorlds ###
 ***
-Info: Make custom worlds to have different values than the [default](#default)
-Value Type: List of Sections Keys
+Info: Make custom worlds to have different values than the [default](#default)  
+Value Type: List of Sections Keys  
 Default Value:
 ```yaml
 CustomWorlds:
-  - _world:
+  - custom_world_1:
       UseWorldBorder: false
       MaxRadius: 1000
       MinRadius: 100
       CenterX: 0
       CenterZ: 0
-  - _world_nether:
+  - other_custom_world:
       MaxRadius: 100000
       MinRadius: 1000
       CenterX: 123
@@ -108,13 +109,28 @@ CustomWorlds:
         - 'forest'
 ```
   
-### Override ###
+### Overrides ###
 ***
-Info: Redirect one worlds '/rtp' command to another world
+Info: Redirect one worlds '/rtp' command to another world  
 Value Type: List of Sections
 Default Value:
 ```yaml
-Override:
-  world_nether: 'world'
-  creative: 'world'
+Overrides:
+  - master_world: 'world'
+  - creative_world: 'world'
+```
+### WorldType ###
+***
+Info: Set the world type for a specific world  
+Value Type: List of Sections  
+Valid Values: 'NORMAL', 'NETHER'  
+Description: 
+  - NORMAL: finds the safest tallest block in the world
+  - NETHER: finds the lowest safest block in the world (aka: caves)  
+Default Value:
+```yaml
+WorldType:
+  - world: 'NORMAL'
+  - world_nether: 'NETHER'
+  - world_the_end: 'NORMAL'
 ```
