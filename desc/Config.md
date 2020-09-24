@@ -10,7 +10,7 @@
 
 ---
 ### Language-File ###
-Set the language, accessible at the [lang](All) file  
+Set the language, accessible at the [lang](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources/lang) file  
 
 ---
 ### Settings ###  
