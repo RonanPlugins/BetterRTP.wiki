@@ -1,5 +1,3 @@
-Here's the full config file and it's description of each section! Need the default file? Get it [here](files/config.yml)
-
 ## Summary ##
 - [Language-File](#language-file)
 - [Settings](#settings)
@@ -17,10 +15,9 @@ Set the language, accessible at the [lang](All) file
 ---
 ### Settings ###  
 Basic plugin settings that can be disabled/changed
-* #### RespectWorldGuard ####
-    Should the plugin respect worldguard regions when attempting to teleport a player 
-<!-- #### RespectGriefprevention #### -->
-<!-- Should the plugin respect GriefPrevention regions when attempting to teleport a player? --> 
+* #### Respect ####
+    Enable Plugin hooks to disallow players from teleporting randomly into defined regions.  
+    Currently supports *WorldGuard*, *GriefPrevention*, *Towny* and *RedProtect*
 * #### MinRadius ####
     The default minimum value \(if worldborder is not set\)  
 * #### MaxAttempts ####
@@ -30,13 +27,15 @@ Basic plugin settings that can be disabled/changed
     ```yaml
     Cooldown:
       Enabled: true
-      Time: 60
+      LockAfter: 0 #Lock the player in infinite cooldown after X rtp's
+      Time: 60 #In seconds
     ```
 * #### Delay ####
-    Delay time someone types /rtp, to actually rtp'ing  
+    Delay time someone types /rtp, to actually start rtp'ing  
     ```yaml
     Delay:
-      Time: 5
+      Enabled: true
+      Time: 5 #In Seconds
       CancelOnMove: true
     ```
 * #### DisableUpdater ###
@@ -60,26 +59,30 @@ Set defaults when a world is not [customized](#customworlds) below
 
 ---
 ### BlacklistedBlocks ###
-Info: A list of blocks you'd like to not have BetterRTP teleport a player onto  
-Value Type: List  
-Default Value:
+A list of blocks you'd like to not have BetterRTP teleport a player onto  
+
+Example:
 ```yaml
 BlacklistedBlocks:
   - stationary_water
   - stationary_lava
   - water
+  - flowing_water
   - lava
+  - flowing_lava
   - cactus
   - leaves
   - leaves_2
   - air
+  - void_air
+  - bedrock
 ```
 
 ### DisabledWorlds ###
 ***
-Info: A list of worlds to NOT allowed BetterRTP to function, only [overriding](#override) a world will allow it to function  
-Value Type: List  
-Default Value:
+A list of worlds to NOT allowed BetterRTP to function, only [overriding](#override) a world will allow it to function  
+
+Example:
 ```yaml
 DisabledWorlds:
   - prison
@@ -116,6 +119,7 @@ Value Type: List of Sections
 Default Value:
 ```yaml
 Overrides:
+  #FORMAT - <CURRENT WORLD>:<DESIRED WORLD>
   - master_world: 'world'
   - creative_world: 'world'
 ```
@@ -133,4 +137,31 @@ WorldType:
   - world: 'NORMAL'
   - world_nether: 'NETHER'
   - world_the_end: 'NORMAL'
+```
+
+### PermissionGroup ###
+***
+Setup a group that will customize a players parameters for a world  
+
+```yaml
+PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger these configs
+  Enabled: false
+  Groups:
+    - vip: # permission: betterrtp.config.vip
+        - Build_World: #World named "Build_World"
+            MaxRadius: 10000
+            MinRadius: 1000
+            Price: 100
+        - Survival_World:
+            UseWorldBorder: false
+            MaxRadius: 5000
+            MinRadius: 1000
+            CenterX: 10
+            CenterZ: 10
+            Price: 10
+    - vip2: # permission: betterrtp.config.vip2
+        - Build_World:
+            MaxRadius: 25000
+            MinRadius: 10000
+            Price: 15
 ```

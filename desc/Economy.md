@@ -1,26 +1,36 @@
-Here's the full config file and it's description of each section! Need the default file? Get it [here](files/economy.yml)
-
 ## Summary ##
  - [Economy](#economy)
+ - [Hunger](#hunger)
  - [CustomWorlds](#customworlds)
 
----
-### Economy
-Info: Edit basic economy settings
-  #### Enable ####
+
+### Economy ###
+***
+Edit basic economy settings
+* #### Enabled ####
   Enable the economy system at all?  
-* #### Price
+* #### Price ###
   The default price to a world that is has no custom price 
+
+
+### Hunger ###
+***
+Require hunger to randomly teleport
+* #### Enable ####
+    Enable the hunger system at all?  
+* #### Honches ###
+    Amount of hunger bars to require to rtp (2 per bar) 
   
----
-### CustomWorlds
-Create custom worlds with a toggle system
-* #### Enabled
-  Enable the customworlds charge? All worlds will default to the basic price  
-* #### Worlds
-  A list of worlds with the price as their value  
-  ```yaml
-  Worlds:
-    world: 5
-    world_end: 0
-  ```
+
+### CustomWorlds ###
+***
+Require different prices for different worlds
+* #### Enabled ###
+    Enable the customworlds charge? All worlds will default to the basic price if disabled  
+* #### Worlds ###
+    A list of worlds with the price as their value  
+    ```yaml
+    Worlds:
+      world: 5
+      world_end: 0
+   ```

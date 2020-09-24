@@ -1,4 +1,4 @@
-Here's the full list of permissions with their descriptions!
+#### Here's the full list of permissions with their descriptions!
 
 ---
 ### Tip ###
@@ -11,18 +11,14 @@ permissions:
     betterrtp.*:
         children:
             betterrtp.use: true
-            betterrtp.world: true
             betterrtp.world.*: true
             betterrtp.bypass.*: true
             betterrtp.player: true
             betterrtp.reload: true
             betterrtp.updater: true
-    betterrtp.world:
-        description: RTP into other worlds
+            betterrtp.biome: true
     betterrtp.world.*:
         description: RTP in all enabled worlds
-    betterrtp.world.<world>:
-            description: RTP in <world>
     betterrtp.bypass.*:
             children:
                 betterrtp.bypass.cooldown: true
@@ -31,10 +27,16 @@ permissions:
     betterrtp.use:
         description: Use RTP command
         default: true
+    betterrtp.world:
+        description: Use world command
     betterrtp.player:
         description: RTP another player
     betterrtp.biome:
         description: RTP to specific biomes
+    betterrtp.group.*:
+        description: Use a permission group to rtp with different restrictions
+    betterrtp.sign:
+        description: Ability to create an RTP sign
     betterrtp.bypass.cooldown:
         description: Bypass cooldowns
     betterrtp.bypass.delay:
@@ -46,5 +48,14 @@ permissions:
         default: op
     betterrtp.updater:
         description: Get notification on new updates
+        default: op
+    betterrtp.info:
+        description: View info about all worlds rtp will work in
+        default: op
+    betterrtp.test:
+        description: While debugger enabled, be able to test particles, potion effects and sounds
+        default: op
+    betterrtp.edit:
+        description: Edit a custom/default world rtp center/radius
         default: op
 ```

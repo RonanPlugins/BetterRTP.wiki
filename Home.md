@@ -5,7 +5,9 @@ This wiki will help how to setup the plugin and more!
 ## Resources ##
    * [Config](Config): Learn the configuration file.
    * [Economy](Economy): View all the economy settings
+   * [Effects](Effects): Learn how to make some cool animations
+   * [Signs](Signs): Create interactable rtp signs
 
 ## Other Files ##
    * [Permissions](Permissions): View the full list of permissions
-   * [All Files](All): View every default file
+   * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources): View every default file
