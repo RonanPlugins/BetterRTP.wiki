@@ -3,7 +3,9 @@
 ## Resources ##
    * [Config](Config)
    * [Economy](Economy)
+   * [Effects](Effects)
+   * [Signs](Signs)
 ***
 ## Other Files ##
    * [Permissions](Permissions)
-   * [All Files](All)
+   * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources)
