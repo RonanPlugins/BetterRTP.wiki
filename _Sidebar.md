@@ -9,3 +9,6 @@
 ## Other Files ##
    * [Permissions](Permissions)
    * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources)
+***
+### Other
+   * [API](API)

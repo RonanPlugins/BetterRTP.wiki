@@ -11,3 +11,6 @@ This wiki will help how to setup the plugin and more!
 ## Other Files ##
    * [Permissions](Permissions): View the full list of permissions
    * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources): View every default file
+
+## Other
+   * [API](API): Learn how to use the internal API that BetterRTP supplies
