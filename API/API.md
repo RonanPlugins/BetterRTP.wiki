@@ -17,7 +17,8 @@ RTP_TeleportPreEvent | Called before a random teleport
 
 #### Commands
 With BetterRTP, you are able to extend the command library by registering your own sub command.
-Lets for example try to add `/rtp link` into the list of commands. This can be used by implementing `RTPCommand`
+Lets for example try to add `link` into the list of commands, creating `/rtp link`.  
+This can be used by implementing `RTPCommand`
 
 ```java
 import me.SuperRonanCraft.BetterRTP.player.commands.RTPCommand;
@@ -54,6 +55,24 @@ public class LinkCommand implements RTPCommand, RTPCommandHelpable {
 }
 ```
 
+#### Registering Commands
+Now that we know how to create a command, we need to load the command into BetterRTP.  
+We can achieve this by running the method `load()` in the following.
+```java
+import me.SuperRonanCraft.BetterRTP.BetterRTP;
+
+public class AddonCommands {
+
+    private final LinkCommand cmd = new LinkCommand();
+
+    public load() {
+        BetterRTP.getInstance().getCmd().registerCommand(cmd, false);
+    }
+}
+```
+
+*Tip:* The register method's boolean is to force the plugin to load the command if the command is only enabled when debug mode is enabled.
+
 #### Reload Listener
 Adding commands are nice, but one pet peeve is that the command gets unloaded everytime someone executes `/rtp reload`.
 So we will need a reload listener and register our commands every time this happens. Which can be detected using the `RTP_CommandEvent` event.
@@ -64,14 +83,14 @@ import me.SuperRonanCraft.BetterRTP.references.customEvents.RTP_CommandEvent;
 
 public class ReloadListener implements Listener {
 
-    public ReloadListener(Main pl) {
+    public ReloadListener(Plugin pl) {
         Bukkit.getPluginManager().registerEvents(this, pl);
     }
 
     @EventHandler
     void reload(RTP_CommandEvent e) {
         if (e.getCmd() instanceof CmdReload)
-            Main.getInstance().load();
+            AddonCommands.load();
     }
 }
 ```
