@@ -102,11 +102,13 @@ CustomWorlds:
       MinRadius: 100
       CenterX: 0
       CenterZ: 0
+      Price: 50
   - other_custom_world:
       MaxRadius: 100000
       MinRadius: 1000
       CenterX: 123
       CenterZ: -123
+      Price: 0
       Biomes:
         - 'desert'
         - 'forest'
