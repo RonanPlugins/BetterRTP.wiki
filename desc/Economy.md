@@ -27,10 +27,10 @@ Require hunger to randomly teleport
 Require different prices for different worlds
 * #### Enabled ###
     Enable the customworlds charge? All worlds will default to the basic price if disabled  
-* #### Worlds ###
+* #### Prices ###
     A list of worlds with the price as their value  
     ```yaml
-    Worlds:
+    Prices:
       world: 5
       world_end: 0
    ```
