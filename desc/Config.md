@@ -151,17 +151,14 @@ PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger thes
         - Build_World: #World named "Build_World"
             MaxRadius: 10000
             MinRadius: 1000
-            Price: 100
         - Survival_World:
             UseWorldBorder: false
             MaxRadius: 5000
             MinRadius: 1000
             CenterX: 10
             CenterZ: 10
-            Price: 10
     - vip2: # permission: betterrtp.config.vip2
         - Build_World:
             MaxRadius: 25000
             MinRadius: 10000
-            Price: 15
 ```
