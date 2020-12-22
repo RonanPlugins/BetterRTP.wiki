@@ -12,3 +12,4 @@
 ***
 ### Other
    * [API](API)
+   * [Addons](BetterRTP Addons)
