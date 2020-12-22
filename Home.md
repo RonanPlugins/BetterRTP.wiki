@@ -14,3 +14,4 @@ This wiki will help how to setup the plugin and more!
 
 ## Other
    * [API](API): Learn how to use the internal API that BetterRTP supplies
+   * [Addons](BetterRTP-Addons): View the addons plugin that add more functionality to BetterRTP!
