@@ -49,7 +49,7 @@ Set defaults when a world is not [customized](#customworlds) below
 * #### Biomes ####
   Set a list of biomes you'd like to limit rtp to teleport to, view more biomes [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html)  
 * #### MaxRadius ####
-  Maximum allowed radius from [CenterX](#centerx) and [CenterZ](#centerz) if useworldborder is false  
+  Maximum allowed radius from [CenterX](#centerx) and [CenterZ](#centerz), still used even if useworldborder is true  
 * #### MinRadius ####
   Minimum allowed radius from the worldborder or center
 * #### CenterX ####
