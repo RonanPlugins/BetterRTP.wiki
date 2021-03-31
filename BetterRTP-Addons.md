@@ -1,3 +1,3 @@
-BetterRTP Addons wiki page
+BetterRTP-Addons wiki page
 
 ## Coming Soon
