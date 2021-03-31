@@ -55,6 +55,7 @@ The portals follow the same rules as `/rtp`, you can view what will be used with
 ---
 ### ExtraEffects ###
 When enabled, ExtraEffects addon will add... well... extra effects.  
+There is more to come with this addon, please leave suggestions on our [Discord](http://ronancraft.net/discord) server!
 * #### Enabled ####
 	Enable this addon
 * #### YOffset ####
@@ -96,6 +97,7 @@ When enabled, the MagicStick addon will allow players to click this item in thei
 ### Commands ###
 When enabled, execute commands when a certain rtp event is triggered.  
 Only two supported are Teleport and Cancelled due to these are only significant events triggered when rtp'ing.
+If you find any more events useful, please leave a suggestion on our [Discord](http://ronancraft.net) server!
 * #### Enabled ####
 	Enable this addon
 * #### Events ####
