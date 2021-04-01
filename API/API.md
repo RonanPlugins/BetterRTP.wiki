@@ -99,8 +99,10 @@ public class ReloadListener implements Listener {
 Want to just RTP a player on your own means? Maybe you want to have you own alias command plugin, or have custom events to rtp a player.  
 Just call the following method:
 ```java
-BetterRTP.getInstance().getRTP().start(player, command_sender, player.getWorld().getName(), null, false, RTP_TYPE.ADDON);
+RTPSetupInformation setup_info = new RTPSetupInformation(player, command_sender, player.getWorld().getName(), true, null, false, RTP_TYPE.ADDON, null);
+BetterRTP.getInstance().getRTP().start(setup_info);
 ```
 *Tip#1:* Player and Command_Sender can be the same, these are just used to send messages, just like what `/rtp player <player>` does.  
 *Tip#2:* You can provide a String list of biomes to this method, as well as to ignore delays for the player so they cannot perform `/rtp` right after.
-This method does not check permissions, so make your own permission checks before hand.
+This method does not check permissions, so make your own permission checks before hand.  
+*Tip#3:* RTP Setup Information is a class now needed for API version 3.0.6+, this class holds data for rtp'ing, you can use this class as well to change data before calling the start method!
