@@ -1,3 +1,5 @@
+Main configuration file, enable and disable features and configure rtp parameters.
+
 ## Summary ##
 - [Language-File](#language-file)
 - [Settings](#settings)
@@ -17,7 +19,7 @@ Set the language, accessible at the [lang](https://github.com/SuperRonanCraft/Be
 Basic plugin settings that can be disabled/changed
 * #### Respect ####
     Enable Plugin hooks to disallow players from teleporting randomly into defined regions.  
-    Currently supports *WorldGuard*, *GriefPrevention*, *Towny* and *RedProtect*
+    View which plugins are supported [here](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources/config)
 * #### MinRadius ####
     The default minimum value \(if worldborder is not set\)  
 * #### MaxAttempts ####
@@ -144,6 +146,7 @@ WorldType:
 ### PermissionGroup ###
 ***
 Setup a group that will customize a players parameters for a world  
+Permission node is setup as such "betterrtp.config.<group_name>"
 
 ```yaml
 PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger these configs
