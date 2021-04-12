@@ -20,7 +20,7 @@ Locations:
 - rad_100:
   World: world
   CenterX: 100
-  CenterY: 150
+  CenterZ: 150
   MaxRadius: 100
   MinRadius: 0
   Shape: square
@@ -28,7 +28,7 @@ Locations:
 - rad_500:
   World: world
   CenterX: 100
-  CenterY: 150
+  CenterZ: 150
   MaxRadius: 500
   MinRadius: 100
   Shape: square
