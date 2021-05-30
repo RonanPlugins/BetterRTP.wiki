@@ -99,7 +99,7 @@ public class ReloadListener implements Listener {
 Want to just RTP a player on your own means? Maybe you want to have you own alias command plugin, or have custom events to rtp a player.  
 Just call the following method:
 ```java
-RTPSetupInformation setup_info = new RTPSetupInformation(player, command_sender, player.getWorld().getName(), true, null, false, RTP_TYPE.ADDON, null);
+RTPSetupInformation setup_info = new RTPSetupInformation(player.getWorld().getName(), command_sender, player, personalized, null, true, RTP_TYPE.ADDON, null);
 BetterRTP.getInstance().getRTP().start(setup_info);
 ```
 *Tip#1:* Player and Command_Sender can be the same, these are just used to send messages, just like what `/rtp player <player>` does.  
