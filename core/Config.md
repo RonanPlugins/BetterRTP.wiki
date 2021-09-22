@@ -124,7 +124,7 @@ CustomWorlds:
 ***
 Redirect one worlds '/rtp' command to another world  
 Formatting is as follows, the "current world" means the world a player is standing in, and "desired world" is the world the player should be redirected to when the players executes "/rtp" in the "current world".  
-**Format: "- <CURRENT WORLD>:<DESIRED WORLD>"**  
+**Format: "- \<CURRENT WORLD\>:\<DESIRED WORLD\>"**  
 Caution: *Please be sure to include the "-" as this is YAML file formatting for creating a list!*
 
 Example:
