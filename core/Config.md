@@ -50,18 +50,21 @@ Set defaults when a world is not [customized](#customworlds) below
   Use the vanilla worldborder of a world? \(Must set worldborder with the vanilla '/worldborder' command!\)  
 * #### Biomes ####
   Set a list of biomes you'd like to limit rtp to teleport to, view more biomes [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html)  
+  **Caution:** *Limiting the amount of biomes allowed to rtp into will use up significant amount of more CPU and more attempts.*
 * #### MaxRadius ####
-  Maximum allowed radius from [CenterX](#centerx) and [CenterZ](#centerz), still used even if useworldborder is true  
+  Maximum allowed radius from the center X/Z  
+  Specifics: If useworldborder is true, this value will be capped at the worldborders radius  
 * #### MinRadius ####
-  Minimum allowed radius from the worldborder or center
-* #### CenterX ####
-  Center X position that you'd like BetterRTP to function in any world if useworldborder is false  
-* #### CenterZ ####
-  Center Z position that you'd like BetterRTP to function in any world if useworldborder is false  
+  Minimum allowed radius from the centers X/Z  
+* #### CenterX/Z ####
+  Center X/Z position that you'd like BetterRTP to function in any world, if useworldborder is true, this will be set to the worldborders center
+* #### Shape ####
+  Type of shape a random location should be found, supported: **square**, **circle**  
+  Default: *Square*  
 
 ---
 ### BlacklistedBlocks ###
-A list of blocks you'd like to not have BetterRTP teleport a player onto  
+A list of blocks you'd like to not have BetterRTP teleport a player onto *(1.8 -> current)*  
 
 Example:
 ```yaml
@@ -82,7 +85,7 @@ BlacklistedBlocks:
 
 ### DisabledWorlds ###
 ***
-A list of worlds to NOT allowed BetterRTP to function, only [overriding](#override) a world will allow it to function  
+A list of worlds to NOT allowed BetterRTP to function, only [overriding](#override) a world to another will allow it to function  
 
 Example:
 ```yaml
@@ -93,9 +96,9 @@ DisabledWorlds:
 
 ### CustomWorlds ###
 ***
-Info: Make custom worlds to have different values than the [default](#default)  
-Value Type: List of Sections Keys  
-Default Value:
+Have multiple worlds follow different teleportation parameters other than the [default](#default)  
+
+Examples:
 ```yaml
 CustomWorlds:
   - custom_world_1:
@@ -104,6 +107,7 @@ CustomWorlds:
       MinRadius: 100
       CenterX: 0
       CenterZ: 0
+      Shape: circle
       Price: 50
   - other_custom_world:
       MaxRadius: 100000
@@ -118,24 +122,30 @@ CustomWorlds:
   
 ### Overrides ###
 ***
-Info: Redirect one worlds '/rtp' command to another world  
-Value Type: List of Sections
-Default Value:
+Redirect one worlds '/rtp' command to another world  
+Formatting is as follows, the "current world" means the world a player is standing in, and "desired world" is the world the player should be redirected to when the players executes "/rtp" in the "current world".  
+**Format: "- <CURRENT WORLD>:<DESIRED WORLD>"**  
+Caution: *Please be sure to include the "-" as this is YAML file formatting for creating a list!*
+
+Example:
 ```yaml
 Overrides:
-  #FORMAT - <CURRENT WORLD>:<DESIRED WORLD>
+  #- <CURRENT WORLD>:<DESIRED WORLD>
   - master_world: 'world'
   - creative_world: 'world'
 ```
 ### WorldType ###
 ***
-Info: Set the world type for a specific world  
-Value Type: List of Sections  
+Set how to determine a safe location (underground or highest block)  
+
 Valid Values: 'NORMAL', 'NETHER'  
 Description: 
   - NORMAL: finds the safest tallest block in the world
   - NETHER: finds the lowest safest block in the world (aka: caves)  
-Default Value:
+  
+Tip: Execute '/rtp info [world_name]' to find out if the world type was registered (these are caps sensitive)  
+
+Example:
 ```yaml
 WorldType:
   - world: 'NORMAL'
