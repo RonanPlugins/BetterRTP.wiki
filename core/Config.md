@@ -85,7 +85,7 @@ BlacklistedBlocks:
 
 ### DisabledWorlds ###
 ***
-A list of worlds to NOT allowed BetterRTP to function, only [overriding](#override) a world to another will allow it to function  
+A list of worlds to NOT allowed BetterRTP to function, only [overriding](#overrides) a world to another will allow it to function  
 
 Example:
 ```yaml
