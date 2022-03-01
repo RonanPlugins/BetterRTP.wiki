@@ -156,13 +156,13 @@ WorldType:
 ### PermissionGroup ###
 ***
 Setup a group that will customize a players parameters for a world  
-Permission node is setup as such "betterrtp.config.<group_name>"
+Permission node is setup as such `betterrtp.group.<group_name>`
 
 ```yaml
 PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger these configs
   Enabled: false
   Groups:
-    - vip: # permission: betterrtp.config.vip
+    - vip: # permission: betterrtp.group.vip
         - Build_World: #World named "Build_World"
             MaxRadius: 10000
             MinRadius: 1000
@@ -172,7 +172,7 @@ PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger thes
             MinRadius: 1000
             CenterX: 10
             CenterZ: 10
-    - vip2: # permission: betterrtp.config.vip2
+    - vip2: # permission: betterrtp.group.vip2
         - Build_World:
             MaxRadius: 25000
             MinRadius: 10000
