@@ -10,7 +10,9 @@ Events are implemented right into the Bukkit API. Just use a Listener class and 
 Event | Description  
 ---|---  
 RTP_CancelledEvent | Called when an rtp is cancelled due to a player moving while under a delay 
-RTP_CommandEvent | Called everytime a player executes `/rtp []`
+RTP_CommandEvent | Called every time a player executes `/rtp ...`
+RTP_FindLocationEvent | Called every time a new location find request is called
+RTP_SettingUpEvent | Called when an rtp is being setup to find a location
 RTP_TeleportEvent | Called right when a safe location is found and about to teleport a player
 RTP_TeleportPostEvent | Called after a random teleport
 RTP_TeleportPreEvent | Called before a random teleport
@@ -66,7 +68,7 @@ public class AddonCommands {
     private final LinkCommand cmd = new LinkCommand();
 
     public load() {
-        BetterRTP.getInstance().getCmd().registerCommand(cmd, false);
+        HelperRTP_Command.registerCommand(cmd, false);
     }
 }
 ```
@@ -97,7 +99,12 @@ public class ReloadListener implements Listener {
 
 #### RTP a Player
 Want to just RTP a player on your own means? Maybe you want to have you own alias command plugin, or have custom events to rtp a player.  
-Just call the following method:
+Just call the following method:  
+Simple Teleport  
+```java
+HelperRTP.tp(player, sendi, world, biomes, RTP_TYPE.ADDON);
+```
+Customized Teleport
 ```java
 RTPSetupInformation setup_info = new RTPSetupInformation(player.getWorld().getName(), command_sender, player, personalized, null, true, RTP_TYPE.ADDON, null);
 BetterRTP.getInstance().getRTP().start(setup_info);
