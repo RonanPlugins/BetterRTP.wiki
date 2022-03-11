@@ -4,6 +4,23 @@ The BetterRTP API is a fairly powerful tool when it comes to changing and listen
 Remember to add `BetterRTP` to your `plugin.yml` -> softdepend.  
 BetterRTP does not currently have an online maven repository, so this will need to be installed manually.
 
+Installing via Maven using Maven Helper in IntelliJ using a New Goal:  
+`install:install-file -Dfile=<path-to-BetterRTP-jar> -DgroupId=me.SuperRonanCraft -DartifactId=BetterRTP -Dversion=3.2.3 -Dpackaging=jar`
+
+pom setup:
+```yaml
+...
+<dependencies>
+  <dependency>
+    <groupId>me.SuperRonanCraft</groupId>
+    <artifactId>BetterRTP</artifactId>
+    <version>3.2.3</version>
+    <scope>provided</scope>
+  </dependency>
+<dependencies>
+...
+```
+
 #### Events
 Events are implemented right into the Bukkit API. Just use a Listener class and `@EventHandler` to listen to these events.
 
