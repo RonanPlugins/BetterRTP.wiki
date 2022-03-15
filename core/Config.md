@@ -45,7 +45,7 @@ Basic plugin settings that can be disabled/changed
     
 ---
 ### Default ###
-Set defaults when a world is not [customized](#customworlds) below
+Set defaults when a [customized world](#customworlds) is missing a value, also applies to locations!
 * #### UseWorldBorder ####
   Use the vanilla worldborder of a world? \(Must set worldborder with the vanilla '/worldborder' command!\)  
 * #### Biomes ####
@@ -57,11 +57,16 @@ Set defaults when a world is not [customized](#customworlds) below
 * #### MinRadius ####
   Minimum allowed radius from the centers X/Z  
 * #### CenterX/Z ####
-  Center X/Z position that you'd like BetterRTP to function in any world, if useworldborder is true, this will be set to the worldborders center
+  Center X/Z position that you'd like BetterRTP to function in any world, if useworldborder is true, this will be set to the vanilla worldborder center
 * #### Shape ####
   Type of shape a random location should be found, supported: **square**, **circle**  
   Default: *Square*  
-
+* #### MinY ####
+  Minimum Y to find a safe location, cannot be higher than 0  
+  Default: 0  
+* #### MaxY ####
+  Maximum Y to find a safe location, cannot be lower than 64 (water level)  
+  Default: 319  
 ---
 ### BlacklistedBlocks ###
 A list of blocks you'd like to not have BetterRTP teleport a player onto *(1.8 -> current)*  
@@ -101,7 +106,7 @@ Have multiple worlds follow different teleportation parameters other than the [d
 Examples:
 ```yaml
 CustomWorlds:
-  - custom_world_1:
+  - custom_world_name:
       UseWorldBorder: false
       MaxRadius: 1000
       MinRadius: 100
@@ -109,6 +114,8 @@ CustomWorlds:
       CenterZ: 0
       Shape: circle
       Price: 50
+      MinY: 0
+      MaxY: 319
   - other_custom_world:
       MaxRadius: 100000
       MinRadius: 1000
@@ -124,26 +131,27 @@ CustomWorlds:
 ***
 Redirect one worlds '/rtp' command to another world  
 Formatting is as follows, the "current world" means the world a player is standing in, and "desired world" is the world the player should be redirected to when the players executes "/rtp" in the "current world".  
-**Format: "- \<CURRENT WORLD\>:\<DESIRED WORLD\>"**  
+**Format: "- \<CURRENT WORLD\>: \<DESIRED WORLD\>"**  
 Caution: *Please be sure to include the "-" as this is YAML file formatting for creating a list!*
 
 Example:
 ```yaml
 Overrides:
-  #- <CURRENT WORLD>:<DESIRED WORLD>
+  #- <CURRENT WORLD>: '<DESIRED WORLD>'
   - master_world: 'world'
   - creative_world: 'world'
 ```
+
 ### WorldType ###
 ***
 Set how to determine a safe location (underground or highest block)  
 
 Valid Values: 'NORMAL', 'NETHER'  
 Description: 
-  - NORMAL: finds the safest tallest block in the world
-  - NETHER: finds the lowest safest block in the world (aka: caves)  
+  - NORMAL: finds the safest *highest* block in the world
+  - NETHER: finds the safest *lowest* block in the world (aka: caves)  
   
-Tip: Execute '/rtp info [world_name]' to find out if the world type was registered (these are caps sensitive)  
+Tip: Execute '/rtp info world [world_name]' to find out if the world type was registered (these are caps sensitive)  
 
 Example:
 ```yaml
