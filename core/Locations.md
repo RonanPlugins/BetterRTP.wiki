@@ -4,11 +4,28 @@ When enabled, this will override CustomWorld and Default parameters setup in the
 
 ## Summary ##
 - [Enabled](#enabled)
+- [RequirePermission](#requirepermission)
+- [UseLocationIfAvailable](#uselocationifavailable)
 - [Locations](#locations)
 
 ---
 ### Enabled ###
 Set whether or not this feature is enabled.
+
+---
+### RequirePermission ###
+version: 3.3.0  
+Require players to have `betterrtp.location.<world_name>` permission per location or `betterrtp.location.*` for all locations
+
+---
+### UseLocationIfAvailable ###
+version: 3.3.0  
+Will choose a location upon `/rtp` if location(s) is available in the world, else world values will apply to player  
+Check if a location is being picked with `/rtp info world <world_name>` without op permissions, or `/rtp info player <player_name>`
+
+---
+### ~~OnlyAllowInWorld~~ - Coming Soon ###
+~~Only allow players to use locations that correspond to the world they are standing in~~
 
 ---
 ### Locations ###
@@ -19,12 +36,16 @@ If a location is not provided with a certain value, the corresponding value will
 Locations:
 - rad_100:
   World: world
+  UseWorldBorder: false
   CenterX: 100
   CenterZ: 150
   MaxRadius: 100
   MinRadius: 0
   Shape: square
   Price: 0
+  Biomes: []
+  MinY: 0
+  MaxY: 319
 - rad_500:
   World: world
   CenterX: 100
