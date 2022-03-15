@@ -20,10 +20,10 @@ Basic plugin settings that can be disabled/changed
 * #### Respect ####
     Enable Plugin hooks to disallow players from teleporting randomly into defined regions.  
     View which plugins are supported [here](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources/config)
-* #### MinRadius ####
-    The default minimum value \(if worldborder is not set\)  
 * #### MaxAttempts ####
-    The maximum amount of tries to find a safe location before giving up.
+    The maximum amount of tries to find a safe location before giving up.  
+    May cause performance issues if set above 100!  
+    *Can't find a location most of the time? Try increasing the search area, and/or make sure there is mostly land around the search area!*
 * #### Cooldown ####
     The amount of time \(in seconds\) someone without the 'betterrtp.bypass.cooldown' permission must wait before rtp'ing again.  
     ```yaml
@@ -45,7 +45,8 @@ Basic plugin settings that can be disabled/changed
     
 ---
 ### Default ###
-Set defaults when a [customized world](#customworlds) is missing a value, also applies to locations!
+Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
+
 * #### UseWorldBorder ####
   Use the vanilla worldborder of a world? \(Must set worldborder with the vanilla '/worldborder' command!\)  
 * #### Biomes ####
