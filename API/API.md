@@ -28,6 +28,7 @@ Event | Description
 ---|---  
 RTP_CancelledEvent | Called when an rtp is cancelled due to a player moving while under a delay 
 RTP_CommandEvent | Called every time a player executes `/rtp ...`
+RTP_CommandEvent_After | Called after a successfully executed command
 RTP_FindLocationEvent | Called every time a new location find request is called
 RTP_SettingUpEvent | Called when an rtp is being setup to find a location
 RTP_TeleportEvent | Called right when a safe location is found and about to teleport a player
