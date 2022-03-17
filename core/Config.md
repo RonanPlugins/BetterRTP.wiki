@@ -9,6 +9,7 @@ Main configuration file, enable and disable features and configure rtp parameter
 - [CustomWorlds](#customworlds)
 - [Overrides](#overrides)
 - [WorldType](#worldtype)
+- [PermissionGroup](#permissiongroup)
 
 ---
 ### Language-File ###
@@ -173,6 +174,7 @@ PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger thes
   Groups:
     - vip: # permission: betterrtp.group.vip
         - Build_World: #World named "Build_World"
+            Priority: 100 #Higher the less prioritized
             MaxRadius: 10000
             MinRadius: 1000
         - Survival_World:
@@ -183,6 +185,7 @@ PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger thes
             CenterZ: 10
     - vip2: # permission: betterrtp.group.vip2
         - Build_World:
+            Priority: 1 #Lower the more prioritized
             MaxRadius: 25000
             MinRadius: 10000
 ```
