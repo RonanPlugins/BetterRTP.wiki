@@ -26,14 +26,14 @@ Events are implemented right into the Bukkit API. Just use a Listener class and 
 
 Event | Description  
 ---|---  
-RTP_CancelledEvent | Called when an rtp is cancelled due to a player moving while under a delay 
-RTP_CommandEvent | Called every time a player executes `/rtp ...`
-RTP_CommandEvent_After | Called after a successfully executed command
-RTP_FindLocationEvent | Called every time a new location find request is called
-RTP_SettingUpEvent | Called when an rtp is being setup to find a location
-RTP_TeleportEvent | Called right when a safe location is found and about to teleport a player
-RTP_TeleportPostEvent | Called after a random teleport
-RTP_TeleportPreEvent | Called before a random teleport
+[RTP_CancelledEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CancelledEvent.java) | Called when an rtp is cancelled due to a player moving while under a delay 
+[RTP_CommandEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CommandEvent.java) | Called every time a player executes `/rtp ...`
+[RTP_CommandEvent_After](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CommandEvent_After.java) | Called after a successfully executed command
+[RTP_FindLocationEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_FindLocationEvent.java) | Called every time a new location find request is called
+[RTP_SettingUpEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_SettingUpEvent.java) | Called when an rtp is being setup to find a location
+[RTP_TeleportEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportEvent.java) | Called right when a safe location is found and about to teleport a player
+[RTP_TeleportPostEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPostEvent.java) | Called after a random teleport
+[RTP_TeleportPreEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPreEvent.java) | Called before a random teleport
 
 #### Commands
 With BetterRTP, you are able to extend the command library by registering your own sub command.
