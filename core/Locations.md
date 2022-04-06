@@ -45,7 +45,7 @@ Locations:
   Price: 0
   Biomes: []
   MinY: 0
-  MaxY: 319
+  MaxY: 320
 - rad_500:
   World: world
   CenterX: 100

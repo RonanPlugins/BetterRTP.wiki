@@ -70,7 +70,7 @@ Set defaults when rtp'ing to a non customized world, or to a [customized world](
   Default: 0  
 * #### MaxY ####
   Maximum Y to find a safe location, cannot be lower than 64 (water level)  
-  Default: 319  
+  Default: 320  
 ---
 ### BlacklistedBlocks ###
 A list of blocks you'd like to not have BetterRTP teleport a player onto *(1.8 -> current)*  
@@ -119,7 +119,7 @@ CustomWorlds:
       Shape: circle
       Price: 50
       MinY: 0
-      MaxY: 319
+      MaxY: 320
   - other_custom_world:
       MaxRadius: 100000
       MinRadius: 1000
