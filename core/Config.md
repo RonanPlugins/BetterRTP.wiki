@@ -26,12 +26,14 @@ Basic plugin settings that can be disabled/changed
     May cause performance issues if set above 100!  
     *Can't find a location most of the time? Try increasing the search area, and/or make sure there is mostly land around the search area!*
 * #### Cooldown ####
-    The amount of time \(in seconds\) someone without the 'betterrtp.bypass.cooldown' permission must wait before rtp'ing again.  
-    ```yaml
-    Cooldown:
-      Enabled: true
-      LockAfter: 0 #Lock the player in infinite cooldown after X rtp's
-      Time: 60 #In seconds
+  The amount of time \(in seconds\) someone without the 'betterrtp.bypass.cooldown' permission must wait before rtp'ing again.  
+  `PerWorld` setting allows to have each world have a cooldown rather than having one global cooldown for every world.    
+  ```yaml
+      Cooldown:
+        Enabled: true
+        LockAfter: 0 #Lock the player in infinite cooldown after X rtp's
+        Time: 60 #In seconds
+        PerWorld: false #Cooldowns handled for each world?
     ```
 * #### Delay ####
     Delay time someone types /rtp, to actually start rtp'ing  
@@ -177,15 +179,18 @@ PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger thes
             Priority: 100 #Higher the less prioritized
             MaxRadius: 10000
             MinRadius: 1000
+            Cooldown: 500 #Custom Cooldowns for Permission Group!
         - Survival_World:
             UseWorldBorder: false
             MaxRadius: 5000
             MinRadius: 1000
             CenterX: 10
             CenterZ: 10
+            Cooldown: 500 #Custom Cooldowns for Permission Group!
     - vip2: # permission: betterrtp.group.vip2
         - Build_World:
             Priority: 1 #Lower the more prioritized
             MaxRadius: 25000
             MinRadius: 10000
+            Cooldown: 450 #Custom Cooldowns for Permission Group!
 ```
