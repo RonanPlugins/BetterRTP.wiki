@@ -46,6 +46,7 @@ Locations:
   Biomes: []
   MinY: 0
   MaxY: 320
+  Cooldown: 100
 - rad_500:
   World: world
   CenterX: 100
