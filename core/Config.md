@@ -27,13 +27,13 @@ Basic plugin settings that can be disabled/changed
     *Can't find a location most of the time? Try increasing the search area, and/or make sure there is mostly land around the search area!*
 * #### Cooldown ####
   The amount of time \(in seconds\) someone without the 'betterrtp.bypass.cooldown' permission must wait before rtp'ing again.  
-  `PerWorld` setting allows to have each world have a cooldown rather than having one global cooldown for every world.    
+  `PerWorld` setting allows to have each world have a cooldown and players can rtp instantly after an rtp into another world, rather than having to wait for the most recent cooldown.    
   ```yaml
       Cooldown:
         Enabled: true
         LockAfter: 0 #Lock the player in infinite cooldown after X rtp's
         Time: 60 #In seconds
-        PerWorld: false #Cooldowns handled for each world?
+        PerWorld: false #Cooldowns handled only for each world? If disabled, player cannot rtp in another world until cooldown has passed
     ```
 * #### Delay ####
     Delay time someone types /rtp, to actually start rtp'ing  
@@ -120,6 +120,7 @@ CustomWorlds:
       Price: 50
       MinY: 0
       MaxY: 320
+      Cooldown: 300 #5 minute world cooldown
   - other_custom_world:
       MaxRadius: 100000
       MinRadius: 1000
