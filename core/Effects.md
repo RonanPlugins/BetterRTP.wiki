@@ -9,7 +9,8 @@
 ### Sounds ####
 ***
 Basic sound system settings  
-More sounds at https://www.spigotmc.org/wiki/cc-sounds-list/
+Legacy sounds: https://www.spigotmc.org/wiki/cc-sounds-list/  
+Current Minecraft sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 * #### Enabled ####
     Enable these sounds at all?
 * #### Delay ####
