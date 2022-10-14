@@ -5,6 +5,7 @@
    * [Economy](Economy)
    * [Effects](Effects)
    * [Signs](Signs)
+   * [Placeholders](Placeholders)
 ***
 ## Resources ##
    * [Permissions](Permissions)
