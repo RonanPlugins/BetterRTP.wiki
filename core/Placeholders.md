@@ -1,4 +1,4 @@
-###### Added in (3.4.5) ######
+###### Added in (3.5.0) ######
 Placeholders that can be used literally anywhere at any time!
 These only work if [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) is installed! (v2.11.2+)
 
@@ -16,6 +16,8 @@ List of all available placeholders, change all `<world_name>` to the world name 
 - `betterrtp_cooldowntime_<world_name>`: Get cooldown time subject to in this world
 - `betterrtp_canrtp_<world_name>`: Get the reason or yes output if player can rtp in set world
 - `betterrtp_canrtp`: Get the reason or yes output if player can rtp in current world
+- `betterrtp_price`: Get the price of rtping in current world
+- `betterrtp_price_<world_name>`: Get the price of rtping in specified world
 
 ---
 ### Config ###
@@ -36,6 +38,6 @@ Editable characteristics of placeholders in the `placeholders.yml` file
     Success: '&aYes' #RTP'ing is ready
     NoPermission: '&cNo Permission' #Player doesn't have permission for this world
     Cooldown: '&fCooling Down' #Player is cooling down
-    Price: '&cNo. &7Reason: &eBankrupt'
-    Hunger: '&cNo. &7Reason: &3Starvation'
+    Price: '&cNo. &7Reason: &eBankrupt' #No Vault money
+    Hunger: '&cNo. &7Reason: &3Starvation' #Not enough Hunger
     ```
