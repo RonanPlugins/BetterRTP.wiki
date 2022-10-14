@@ -26,11 +26,14 @@ Editable characteristics of placeholders in the `placeholders.yml` file
     - Mostly used for Cooldowns
     ```yaml
     Days: '{0} Day(s)' #Displays the amount of days in time (removed if 0)
-    Hours: '{0} Hours, ' #Displays hours of time (removed if 0)
-    Minutes: '{0} Mins and' #Displays minutes of time (removed if 0)
+    Hours: '{0} Hours' #Displays hours of time (removed if 0)
+    Minutes: '{0} Mins' #Displays minutes of time (removed if 0)
     Seconds: '{0} Secs' #You get it...
     ZeroAll: 'None' #If all times are 0, this is shown
-    Infinite: 'Inf' #If a time is too large (When a cooldown is LOCKED)
+    Infinite: 'Inf' #If a time is < 0 (When a cooldown is LOCKED)
+    Separator:
+      Middle:  ', ' #Ex: 1 Days, 5 Hours, 2 mins and 5 secs
+      Last:  ' and ' #Ex: 1 Mins and 10 Secs
     ```
   - ##### CanRTP #####
     - Placeholders for the %betterrtp_canrtp(...)% placeholders
