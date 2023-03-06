@@ -1,14 +1,24 @@
 The BetterRTP API is a fairly powerful tool when it comes to changing and listening to RTP events.
 
-#### Getting Started
-Remember to add `BetterRTP` to your `plugin.yml` -> softdepend.  
-BetterRTP does not currently have an online maven repository, so this will need to be installed manually.
+## Getting Started
 
-Installing via Maven using Maven Helper in IntelliJ using a New Goal:  
-`install:install-file -Dfile=<path-to-BetterRTP-jar> -DgroupId=me.SuperRonanCraft -DartifactId=BetterRTP -Dversion=3.2.3 -Dpackaging=jar`
+> ⚠️ Remember to add `BetterRTP` to your `plugin.yml` -> softdepend.
 
-pom setup:
-```yaml
+BetterRTP can be installed using the online repository. https://repo.ronanplugins.com/  
+Use the drop down boxes below for the configuration you need.
+
+<details>
+<summary>Maven Setup</summary>
+
+```xml
+...
+<repositories>
+    <repository>
+    <id>ronanplugins-releases</id>
+    <name>Ronan Plugins</name>
+    <url>https://repo.ronanplugins.com/releases</url>
+    </repository>
+<repositories>
 ...
 <dependencies>
   <dependency>
@@ -20,8 +30,35 @@ pom setup:
 <dependencies>
 ...
 ```
+</details>
+ <br>
+<details>
+<summary>Gradle</summary>
 
-#### Events
+```gradle
+...
+repositories {
+    maven {url "https://repo.ronanplugins.com/releases"}
+}
+...
+dependencies {
+    implementation "com.ronanplugins:BetterRTP:3.6.2"
+}
+...
+```
+</details>
+
+<br>
+
+<details>
+<summary>Manual Setup</summary>
+
+Installing via Maven using Maven Helper in IntelliJ using a New Goal:  
+`install:install-file -Dfile=<path-to-BetterRTP-jar> -DgroupId=me.SuperRonanCraft -DartifactId=BetterRTP -Dversion=3.2.3 -Dpackaging=jar`
+</details>
+
+---
+## Events
 Events are implemented right into the Bukkit API. Just use a Listener class and `@EventHandler` to listen to these events.
 
 Event | Cancellable | Description  
@@ -35,7 +72,8 @@ Event | Cancellable | Description
 [RTP_TeleportPostEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPostEvent.java) | No | Called after a random teleport
 [RTP_TeleportPreEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPreEvent.java) | Yes | Called before a random teleport
 
-#### Commands
+---
+## Commands
 With BetterRTP, you are able to extend the command library by registering your own sub command.
 Lets for example try to add `link` into the list of commands, creating `/rtp link`.  
 This can be used by implementing `RTPCommand`
