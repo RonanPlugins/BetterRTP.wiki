@@ -52,6 +52,18 @@ The portals follow the same rules as `/rtp`, you can view what will be used with
 * #### IgnoreCooldown ####
 	Should the portal add a cooldown onto a player, making it so they can do `/rtp` right after they use the portal.
 
+#### How to Setup a RTP Portal! ####
+Portals are easy to setup, all you need to do is follow these steps:
+- Step 1: Look at one of the corners of the a framed portal you'd like to make it RTP
+- Step 2: Execute `/rtp portals loc1` (this block should turn into glowstone)*
+- Step 3: Look at the adjacent (opposite) corner of the portal
+- Step 4: Execute `/rtp portals loc2` (you should then get a region confirmation or suggestion)
+- Step 5: Execute `/rtp portals create <your desired name> <desired world to rtp into>`
+- Step 6: Walk into the region and done!
+
+Legend:
+*: Glowstone block is fake and is here just as an indicator of a portals corners you are setting up
+
 ---
 ### ExtraEffects ###
 When enabled, ExtraEffects addon will add... well... extra effects.  
