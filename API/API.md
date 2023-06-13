@@ -4,7 +4,7 @@ The BetterRTP API is a fairly powerful tool when it comes to changing and listen
 
 > ⚠️ Remember to add `BetterRTP` to your `plugin.yml` -> softdepend.
 
-BetterRTP can be installed using the online repository. https://repo.ronanplugins.com/  
+BetterRTP can be installed using the online repository. [logs.ronanplugins.com](https://repo.ronanplugins.com/#/releases/com/ronanplugins/BetterRTP)
 Use the drop down boxes below for the configuration you need.
 
 <details>
