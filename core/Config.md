@@ -142,9 +142,9 @@ Caution: *Please be sure to include the "-" as this is YAML file formatting for 
 Example:
 ```yaml
 Overrides:
-  #- <CURRENT WORLD>: '<DESIRED WORLD>'
-  - master_world: 'world'
-  - creative_world: 'world'
+  #- <CURRENT WORLD>: <DESIRED WORLD>
+  - master_world: world
+  - creative_world: world
 ```
 
 ### WorldType ###
@@ -161,9 +161,9 @@ Tip: Execute '/rtp info world [world_name]' to find out if the world type was re
 Example:
 ```yaml
 WorldType:
-  - world: 'NORMAL'
-  - world_nether: 'NETHER'
-  - world_the_end: 'NORMAL'
+  - world: NORMAL
+  - world_nether: NETHER
+  - world_the_end: NORMAL
 ```
 
 ### PermissionGroup ###
