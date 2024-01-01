@@ -11,8 +11,9 @@ This wiki will help how to set up BetterRTP and the premium [Addons](https://www
    * [Placeholders](Placeholders): Placeholders when PlaceholderAPI is installed
 
 ## Resources ##
+   * [World Setup Types](World-Setup-Types): List of editable values for each RTP configuration
    * [Permissions](Permissions): View the full list of permissions
-   * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources): View every default file
+   * [Config Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources): View every default file
 
 ## Other
    * [API](API): Learn how to use the internal API that BetterRTP supplies
