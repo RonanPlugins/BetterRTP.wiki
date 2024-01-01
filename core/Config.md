@@ -49,7 +49,7 @@ Basic plugin settings that can be disabled/changed
 ---
 ### Default ###
 Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
-Check out [World Setup Types](World Setup Types#default) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information
 
 ---
 ### BlacklistedBlocks ###
@@ -86,7 +86,7 @@ DisabledWorlds:
 ### CustomWorlds ###
 ***
 Have multiple worlds follow different teleportation parameters other than the [default](#default)  
-Check out [World Setup Types](WorldSetupTypes) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information
 Examples:
 ```yaml
 CustomWorlds:
@@ -150,7 +150,7 @@ WorldType:
 ***
 Setup a group that will customize a players parameters for a world  
 Permission node is setup as such `betterrtp.group.<group_name>`
-Check out [World Setup Types](WorldSetupTypes) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information
 
 ```yaml
 PermissionGroup: #Player requires "betterrtp.group.<group_name>" to trigger these configs
