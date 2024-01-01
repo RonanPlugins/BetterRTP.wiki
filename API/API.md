@@ -63,7 +63,7 @@ Events are implemented right into the Bukkit API. Just use a Listener class and 
 
 Event | Cancellable | Description  
 ---|---|---  
-[RTP_CancelledEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CancelledEvent.java) | No(lol) | Called when an rtp is cancelled due to a player moving while under a delay 
+[RTP_CancelledEvent](../../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CancelledEvent.java) | No(lol) | Called when an rtp is cancelled due to a player moving while under a delay 
 [RTP_CommandEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CommandEvent.java) | Yes | Called every time a player executes `/rtp ...`
 [RTP_CommandEvent_After](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_CommandEvent_After.java) | No | Called after a successfully executed command
 [RTP_FindLocationEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_FindLocationEvent.java) | Yes | Called every time a new location find request is called
