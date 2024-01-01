@@ -49,28 +49,8 @@ Basic plugin settings that can be disabled/changed
 ---
 ### Default ###
 Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
+Check out [World Setup Types](WorldSetupTypes#default) to see more information
 
-* #### UseWorldBorder ####
-  Use the vanilla worldborder of a world? \(Must set worldborder with the vanilla '/worldborder' command!\)  
-* #### Biomes ####
-  Set a list of biomes you'd like to limit rtp to teleport to, view more biomes [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html)  
-  **Caution:** *Limiting the amount of biomes allowed to rtp into will use up significant amount of more CPU and more attempts.*
-* #### MaxRadius ####
-  Maximum allowed radius from the center X/Z  
-  Specifics: If useworldborder is true, this value will be capped at the worldborders radius  
-* #### MinRadius ####
-  Minimum allowed radius from the centers X/Z  
-* #### CenterX/Z ####
-  Center X/Z position that you'd like BetterRTP to function in any world, if useworldborder is true, this will be set to the vanilla worldborder center
-* #### Shape ####
-  Type of shape a random location should be found, supported: **square**, **circle**  
-  Default: *Square*  
-* #### MinY ####
-  Minimum Y to find a safe location, cannot be higher than 0  
-  Default: 0  
-* #### MaxY ####
-  Maximum Y to find a safe location, cannot be lower than 64 (water level)  
-  Default: 320  
 ---
 ### BlacklistedBlocks ###
 A list of blocks you'd like to not have BetterRTP teleport a player onto *(1.8 -> current)*  
@@ -106,7 +86,7 @@ DisabledWorlds:
 ### CustomWorlds ###
 ***
 Have multiple worlds follow different teleportation parameters other than the [default](#default)  
-
+Check out [World Setup Types](WorldSetupTypes) to see more information
 Examples:
 ```yaml
 CustomWorlds:
@@ -170,9 +150,10 @@ WorldType:
 ***
 Setup a group that will customize a players parameters for a world  
 Permission node is setup as such `betterrtp.group.<group_name>`
+Check out [World Setup Types](WorldSetupTypes) to see more information
 
 ```yaml
-PermissionGroup: #Player requires "betterrtp.group.<world_name>" to trigger these configs
+PermissionGroup: #Player requires "betterrtp.group.<group_name>" to trigger these configs
   Enabled: false
   Groups:
     - vip: # permission: betterrtp.group.vip
