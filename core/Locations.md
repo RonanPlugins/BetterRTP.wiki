@@ -32,6 +32,8 @@ Check if a location is being picked with `/rtp info world <world_name>` without 
 Set a list of regions, configure them in interesting areas, or larger and larger regions for players to use.
 
 If a location is not provided with a certain value, the corresponding value will be provided either by a CustomWorld or Default value
+
+Check out [World Setup Types](WorldSetupTypes#default) to see more information
 ```yaml
 Locations:
 - rad_100:
