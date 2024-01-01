@@ -33,7 +33,7 @@ Set a list of regions, configure them in interesting areas, or larger and larger
 
 If a location is not provided with a certain value, the corresponding value will be provided either by a CustomWorld or Default value
 
-Check out [World Setup Types](WorldSetupTypes#default) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information
 ```yaml
 Locations:
 - rad_100:
