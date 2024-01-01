@@ -3,7 +3,7 @@ There are three primary ways of setting up a teleporting sequence. Priority of s
 ### Setup Types
 - **[Default](Config#default)**: Basic values every RTP attempt will use no matter what *- config.yml*
 - **[Custom World](Config#customworld)**: Only a specific world will use this setup *- config.yml*
-- **[Locations](Locations)**: Used when a player executes '/rtp location <loc_name>' or when "UseLocationIfAvailable" in `locations.yml` is enabled *- locations.yml*
+- **[Locations](Locations)**: Used when a player executes '/rtp location <loc_name>' or when "UseLocationIfAvailable" is enabled *- locations.yml*
 - **[Permission Group](Config#permissiongroup)**: Specific players setups when they have a `betterrtp.group.<group_name>` permission *- config.yml*
 
 This ladder works by when a higher priority does not have a value set or is invalid, the next lower setup information will be used
