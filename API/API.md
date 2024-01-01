@@ -71,7 +71,7 @@ Event | Cancellable | Description
 [RTP_TeleportEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportEvent.java) | No | Called right when a safe location is found and about to teleport a player
 [RTP_TeleportPostEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPostEvent.java) | No | Called after a random teleport
 [RTP_TeleportPreEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_TeleportPreEvent.java) | Yes | Called before a random teleport
-
+[RTP_FailedEvent](../../blob/master/src/main/java/me/SuperRonanCraft/BetterRTP/references/customEvents/RTP_FailedEvent.java) | No | Called when max teleport attempts reached
 ---
 ## Commands
 With BetterRTP, you are able to extend the command library by registering your own sub command.
