@@ -49,7 +49,7 @@ Basic plugin settings that can be disabled/changed
 ---
 ### Default ###
 Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
-Check out [World Setup Types](WorldSetupTypes#default) to see more information
+Check out [World Setup Types](World Setup Types#default) to see more information
 
 ---
 ### BlacklistedBlocks ###
