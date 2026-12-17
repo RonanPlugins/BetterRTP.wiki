@@ -1,9 +1,9 @@
-#### Here's the full list of permissions with their descriptions!
+#### Common permissions and their descriptions. See the [bundled permissions.yml](https://github.com/RonanPlugins/BetterRTP/blob/master/BetterRTP-Core/src/main/resources/permissions.yml) for more.
 
 ---
 ### Tip ###
 The "chidlren" node means what other permissions are also included in the parent permission
-Just add "betterrtp.*" get give a player ALL permission to the plugin :)
+`betterrtp.*` grants the permissions listed as its children, rather than every possible permission; assign administrative permissions only to trusted staff.
 
 
 ```yaml
@@ -56,6 +56,18 @@ permissions:
         description: While debugger enabled, be able to test particles, potion effects and sounds
         default: op
     betterrtp.edit:
-        description: Edit a custom/default world rtp center/radius
+        description: Edit RTP settings
         default: op
 ```
+
+Additional permissions:
+
+| Permission | Description |
+| --- | --- |
+| `betterrtp.location` | Use `/rtp location <name>`. |
+| `betterrtp.location.<location_name>` | Use a named location when `RequirePermission` is enabled. |
+| `betterrtp.bypass.location` | Bypass the `UseLocationsInSameWorld` restriction. |
+| `betterrtp.editor` | Open and apply Core web editor configurations (default: op). |
+| `betterrtp.addon.editor` | Open and apply Addons web editor configurations (default: op). |
+
+See [Web Configuration Editor](Web-Configuration-Editor) for both editor workflows.

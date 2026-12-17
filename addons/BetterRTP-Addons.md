@@ -1,17 +1,18 @@
-BetterRTP-Addons config wiki page
+BetterRTP-Addons config wiki page. For editing or syncing your Addons configuration, see the [Web Configuration Editor](Web-Configuration-Editor).
 
 ## Summary ##
 - [Language-File](#language-file)
 - [Flashback](#flashback)
 - [Logger](#logger)
 - [Portals](#portals)
-- [ExtraEffects](#extraEffects)
-- [MagicStick](#magicStick)
+- [ExtraEffects](#extraeffects)
+- [FloorRipple](#floorripple)
+- [MagicStick](#magicstick)
 - [Commands](#commands)
 
 ---
 ### Language-File ###
-Set the language, accessible at the [lang](https://github.com/SuperRonanCraft/BetterRTP/tree/master/BetterRTPAddons/src/main/resources/lang) file  
+Set the language, accessible at the [lang](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTPAddons/src/main/resources/lang) file
 
 ---
 ### Flashback ###  
@@ -76,6 +77,47 @@ There is more to come with this addon, please leave suggestions on our [Discord]
 		Enable this effect
 	* #### Offset ####
 		Amount of blocks to be teleported into the sky
+
+---
+### FloorRipple ###
+Available in the BetterRTP Addons 1.8.12 code. Install an Addons build that includes this feature and a version of ProtocolLib compatible with your server. Unlike normal BetterRTP sounds, this effect **requires ProtocolLib**; if it is missing, the addon is skipped.
+
+FloorRipple temporarily shows a wave of fake blocks beneath and around an RTP player. All changes are client-side packets: no actual blocks are placed, destroyed, harvested, or replaced on the server. The original appearance is restored after the wave passes.
+
+Add `FloorRipple` at the top level of the Addons `config.yml`, not inside `ExtraEffects`:
+
+```yaml
+FloorRipple:
+  Enabled: true
+  OnDeparture: false
+  OnArrival: true
+  Materials:
+    - GOLD_BLOCK
+    - DIAMOND_BLOCK
+  Radius: 5
+  WaveWidth: 2
+  WaveInterval: 2
+  RestoreDelay: 10
+  FollowTerrain: true
+  VisibleToOthers: true
+  ViewDistance: 32
+```
+
+| Setting | Description |
+| --- | --- |
+| `Enabled` | Turns the addon on or off. |
+| `OnDeparture` | Show the animation when RTP starts; it does not delay teleportation. |
+| `OnArrival` | Show the animation at the RTP destination. |
+| `Materials` | Palette of solid block materials recognized by your server. |
+| `Radius` | Maximum distance of the ripple in blocks (1–12). |
+| `WaveWidth` | Number of rings kept visible together (1 through radius + 1). |
+| `WaveInterval` | Ticks between rings (1–20). |
+| `RestoreDelay` | Extra ticks before each ring is restored (0–200). |
+| `FollowTerrain` | Follow nearby terrain, searching up or down by up to 3 blocks. |
+| `VisibleToOthers` | Show the effect to nearby players as well as the RTP player. |
+| `ViewDistance` | Maximum viewing distance for nearby observers, in blocks. |
+
+For fewer visual updates, reduce `Radius`, use one material, or set `VisibleToOthers: false`.
 
 ---
 ### MagicStick ###

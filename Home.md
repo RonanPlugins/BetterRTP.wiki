@@ -13,7 +13,14 @@ This wiki will help how to set up BetterRTP and the premium [Addons](https://www
 ## Resources ##
    * [World Setup Types](World-Setup-Types): List of editable values for each RTP configuration
    * [Permissions](Permissions): View the full list of permissions
-   * [Config Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources): View every default file
+   * [Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources): View default BetterRTP configuration files
+   * [Addons Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTPAddons/src/main/resources): View default BetterRTP Addons configuration files
+   * [Web Configuration Editor](Web-Configuration-Editor): Edit, download, or sync plugin configurations
+   * [RTP Shapes and Regions](RTP-Shapes-and-Regions): Square, circle, and upcoming rectangle configuration examples
+
+## Support
+
+BetterRTP supports Bukkit/Spigot, Paper, and Folia. Use an up-to-date build compatible with your server version. For help diagnosing RTP settings, run `/rtp info` or `/rtp info world <world_name>`. In current builds, log upload actions share information with [mclo.gs](https://mclo.gs) only when an administrator chooses to upload. Review logs before sharing; the upload limit is 5 MiB.
 
 ## Other
    * [API](API): Learn how to use the internal API that BetterRTP supplies

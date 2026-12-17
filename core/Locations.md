@@ -6,6 +6,7 @@ When enabled, this will override CustomWorld and Default parameters setup in the
 - [Enabled](#enabled)
 - [RequirePermission](#requirepermission)
 - [UseLocationIfAvailable](#uselocationifavailable)
+- [UseLocationsInSameWorld](#uselocationsinsameworld)
 - [Locations](#locations)
 
 ---
@@ -15,7 +16,7 @@ Set whether or not this feature is enabled.
 ---
 ### RequirePermission ###
 version: 3.3.0  
-Require players to have `betterrtp.location.<world_name>` permission per location or `betterrtp.location.*` for all locations
+Require players to have `betterrtp.location.<location_name>` permission per location or `betterrtp.location.*` for all locations
 
 ---
 ### UseLocationIfAvailable ###
@@ -24,16 +25,16 @@ Will choose a location upon `/rtp` if location(s) is available in the world, els
 Check if a location is being picked with `/rtp info world <world_name>` without op permissions, or `/rtp info player <player_name>`
 
 ---
-### ~~OnlyAllowInWorld~~ - Coming Soon ###
-~~Only allow players to use locations that correspond to the world they are standing in~~
+### UseLocationsInSameWorld ###
+When `true`, a player can only select locations in the relevant world. Grant `betterrtp.bypass.location` to allow cross-world location selection. Set `false` to allow locations in other worlds (subject to normal permissions).
 
 ---
 ### Locations ###
 Set a list of regions, configure them in interesting areas, or larger and larger regions for players to use.
 
-If a location is not provided with a certain value, the corresponding value will be provided either by a CustomWorld or Default value
+Omitted location settings generally inherit `Default` values. A named location is its own RTP setup.
 
-Check out [World Setup Types](World-Setup-Types) to see more information
+Check out [World Setup Types](World-Setup-Types) or the [upcoming rectangle location example](RTP-Shapes-and-Regions#named-location).
 ```yaml
 Locations:
 - rad_100:
@@ -60,5 +61,5 @@ Locations:
 ```
 
 Locations can be used with `/rtp location <location_name>`, but require the permission `betterrtp.location`.
-When teleporting with `/rtp` a location, if specified in the target world, will be randomly picked for the player.
+With `UseLocationIfAvailable: true`, a permitted location is randomly selected for normal `/rtp` when available. Set it to `false` to reserve named locations for explicit location commands.
 If no location is specified in the world, either CustomWorld or Default world parameters will be assigned.

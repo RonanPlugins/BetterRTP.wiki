@@ -5,11 +5,15 @@
    * [Economy](Economy)
    * [Effects](Effects)
    * [Signs](Signs)
+   * [Locations](Locations)
    * [Placeholders](Placeholders)
 ***
 ## Resources ##
    * [Permissions](Permissions)
-   * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources)
+   * [World Setup Types](World-Setup-Types)
+   * [RTP Shapes and Regions](RTP-Shapes-and-Regions)
+   * [Web Configuration Editor](Web-Configuration-Editor)
+   * [Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources)
 ***
 ### Other
    * [API](API)

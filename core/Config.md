@@ -5,7 +5,7 @@ Main configuration file, enable and disable features and configure rtp parameter
 - [Settings](#settings)
 - [Default](#default)
 - [BlacklistedBlocks](#blacklistedblocks)
-- [DiabledWorlds](#disabledworlds)
+- [DisabledWorlds](#disabledworlds)
 - [CustomWorlds](#customworlds)
 - [Overrides](#overrides)
 - [WorldType](#worldtype)
@@ -13,14 +13,18 @@ Main configuration file, enable and disable features and configure rtp parameter
 
 ---
 ### Language-File ###
-Set the language, accessible at the [lang](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources/lang) file  
+Select a bundled language file from [lang](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources/lang). For example, Estonian was added in BetterRTP 3.7.2:
+
+```yaml
+Language-File: 'et.yml'
+```
 
 ---
 ### Settings ###  
 Basic plugin settings that can be disabled/changed
 * #### Respect ####
     Enable Plugin hooks to disallow players from teleporting randomly into defined regions.  
-    View which plugins are supported [here](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources/config)
+    View supported integrations in the [default config.yml](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources/config.yml). Set the matching `Settings.Respect` option to `true` and install the corresponding protection plugin. Examples include `Dominion`, `MinePlots`, `hClaims`, `WorldGuard`, and `HuskClaims`.
 * #### MaxAttempts ####
     The maximum amount of tries to find a safe location before giving up.  
     May cause performance issues if set above 100!  
@@ -43,13 +47,17 @@ Basic plugin settings that can be disabled/changed
       Time: 5 #In Seconds
       CancelOnMove: true
     ```
+* #### Queue ####
+    `Queue.Enabled` prepares safe RTP destinations ahead of player requests. It can reduce the time players wait for a search.
+* #### PreloadRadius ####
+    The number of chunks to preload around a safe destination. Larger radii may increase chunk loading work.
 * #### DisableUpdater ###
     Disable displaying when a new update is available?
     
 ---
 ### Default ###
 Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
-Check out [World Setup Types](World-Setup-Types) to see more information
+Check out [World Setup Types](World-Setup-Types) and [RTP Shapes and Regions](RTP-Shapes-and-Regions) for settings and examples, including the upcoming rectangle feature.
 
 ---
 ### BlacklistedBlocks ###
@@ -86,7 +94,7 @@ DisabledWorlds:
 ### CustomWorlds ###
 ***
 Have multiple worlds follow different teleportation parameters other than the [default](#default)  
-Check out [World Setup Types](World-Setup-Types) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information. For an upcoming rectangular custom world, see [the rectangle example](RTP-Shapes-and-Regions#custom-world).
 Examples:
 ```yaml
 CustomWorlds:
@@ -150,7 +158,7 @@ WorldType:
 ***
 Setup a group that will customize a players parameters for a world  
 Permission node is setup as such `betterrtp.group.<group_name>`
-Check out [World Setup Types](World-Setup-Types) to see more information
+Check out [World Setup Types](World-Setup-Types) to see more information, including the [upcoming rectangular permission group example](RTP-Shapes-and-Regions#permission-group).
 
 ```yaml
 PermissionGroup: #Player requires "betterrtp.group.<group_name>" to trigger these configs

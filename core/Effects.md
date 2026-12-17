@@ -8,7 +8,19 @@
 
 ### Sounds ####
 ***
-Basic sound system settings  
+Basic sound system settings in `effects.yml`. Since BetterRTP 3.7.2, sounds use the native Bukkit sound API on Bukkit, Spigot, Paper, and Folia; ProtocolLib is not required even when installed. Remove the obsolete `Sounds.ProtocolLibSound` setting when updating.
+
+Use case-insensitive Bukkit sound names or namespaced resource keys (including custom sounds supplied by a resource pack). Choose sounds available on your Minecraft version. For example:
+
+```yaml
+Sounds:
+  Enabled: true
+  Delay: 'ENTITY_TNT_PRIMED'
+  Success: 'minecraft:entity.generic.explode'
+```
+
+A blank value skips that sound; invalid or unavailable sounds will not prevent teleportation.
+
 Legacy sounds: https://www.spigotmc.org/wiki/cc-sounds-list/  
 Current Minecraft sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 * #### Enabled ####
@@ -24,7 +36,7 @@ Send title messages when rtp'ing
 * #### Enabled ####
     Enable titles at all? 
 * #### Types* ####
-    Setup a config for each title type *Teleport*, *Delay*, *Cancelled* and *Loading*
+    Setup a config for each title type *NoDelay*, *Teleport*, *Delay*, *Cancelled*, *Loading*, and *Failed*
     ```yaml
     <Type>: #The title type listed above
       Title: 'Teleported!'
