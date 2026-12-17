@@ -34,7 +34,7 @@ Set a list of regions, configure them in interesting areas, or larger and larger
 
 Omitted location settings generally inherit `Default` values. A named location is its own RTP setup.
 
-Check out [World Setup Types](World-Setup-Types) or the [upcoming rectangle location example](RTP-Shapes-and-Regions#named-location).
+Check out [World Setup Types](World-Setup-Types) or the [rectangle location example](RTP-Shapes-and-Regions#named-location).
 ```yaml
 Locations:
 - rad_100:

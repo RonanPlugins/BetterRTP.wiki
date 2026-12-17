@@ -16,7 +16,7 @@ This wiki will help how to set up BetterRTP and the premium [Addons](https://www
    * [Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources): View default BetterRTP configuration files
    * [Addons Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTPAddons/src/main/resources): View default BetterRTP Addons configuration files
    * [Web Configuration Editor](Web-Configuration-Editor): Edit, download, or sync plugin configurations
-   * [RTP Shapes and Regions](RTP-Shapes-and-Regions): Square, circle, and upcoming rectangle configuration examples
+   * [RTP Shapes and Regions](RTP-Shapes-and-Regions): Square, circle, and rectangle configuration examples
 
 ## Support
 

@@ -57,7 +57,7 @@ Basic plugin settings that can be disabled/changed
 ---
 ### Default ###
 Set defaults when rtp'ing to a non customized world, or to a [customized world](#customworlds) missing a value, also applies to locations!  
-Check out [World Setup Types](World-Setup-Types) and [RTP Shapes and Regions](RTP-Shapes-and-Regions) for settings and examples, including the upcoming rectangle feature.
+Check out [World Setup Types](World-Setup-Types) and [RTP Shapes and Regions](RTP-Shapes-and-Regions) for settings and examples, including the rectangle feature.
 
 ---
 ### BlacklistedBlocks ###
@@ -94,7 +94,7 @@ DisabledWorlds:
 ### CustomWorlds ###
 ***
 Have multiple worlds follow different teleportation parameters other than the [default](#default)  
-Check out [World Setup Types](World-Setup-Types) to see more information. For an upcoming rectangular custom world, see [the rectangle example](RTP-Shapes-and-Regions#custom-world).
+Check out [World Setup Types](World-Setup-Types) to see more information. For a rectangular custom world, see [the rectangle example](RTP-Shapes-and-Regions#custom-world).
 Examples:
 ```yaml
 CustomWorlds:
@@ -158,7 +158,7 @@ WorldType:
 ***
 Setup a group that will customize a players parameters for a world  
 Permission node is setup as such `betterrtp.group.<group_name>`
-Check out [World Setup Types](World-Setup-Types) to see more information, including the [upcoming rectangular permission group example](RTP-Shapes-and-Regions#permission-group).
+Check out [World Setup Types](World-Setup-Types) to see more information, including the [rectangular permission group example](RTP-Shapes-and-Regions#permission-group).
 
 ```yaml
 PermissionGroup: #Player requires "betterrtp.group.<group_name>" to trigger these configs

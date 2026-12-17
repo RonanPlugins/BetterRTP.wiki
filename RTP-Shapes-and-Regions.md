@@ -1,6 +1,6 @@
 BetterRTP's horizontal search region controls where the plugin looks for a safe destination. Safety checks, biome restrictions, protected regions, and vertical bounds still apply.
 
-**Availability:** Square and circle are available in BetterRTP 3.7.2. Rectangle support is proposed in [PR #276](https://github.com/RonanPlugins/BetterRTP/pull/276) and is not included in 3.7.2. The rectangle examples below apply to a future build that includes that change.
+**Availability:** Rectangle support was added in [PR #276](https://github.com/RonanPlugins/BetterRTP/pull/276). Use a build that includes this change for the rectangle examples below; older builds support square and circle only.
 
 ## Square and circle
 
@@ -8,7 +8,7 @@ BetterRTP's horizontal search region controls where the plugin looks for a safe 
 | --- | --- | --- |
 | `square` | Square centered on X/Z; the minimum radius excludes an inner square. | `CenterX`, `CenterZ`, `MinRadius`, `MaxRadius` |
 | `circle` | Circle centered on X/Z; the minimum radius excludes an inner circle. | `CenterX`, `CenterZ`, `MinRadius`, `MaxRadius` |
-| `rectangle` (upcoming) | Independent horizontal limits, including asymmetrical or long, narrow regions. | `MinX`, `MaxX`, `MinZ`, `MaxZ` |
+| `rectangle` | Independent horizontal limits, including asymmetrical or long, narrow regions. | `MinX`, `MaxX`, `MinZ`, `MaxZ` |
 
 A conventional square region in `config.yml`:
 
@@ -24,7 +24,7 @@ Default:
 
 Change `Shape: circle` to search a circular ring with the same radii. Set `MinRadius: 0` to include the center. The maximum radius must exceed the minimum.
 
-## Rectangle settings (upcoming)
+## Rectangle settings
 
 - `MinX`, `MaxX`, `MinZ`, and `MaxZ` are absolute, inclusive block coordinates. Negative coordinates and a single row or column are valid. Each minimum must be no greater than its maximum.
 - `CenterX`, `CenterZ`, `MinRadius`, and `MaxRadius` are ignored in rectangle mode; they can remain in the configuration for square/circle overrides.
@@ -129,6 +129,6 @@ Administrators with `betterrtp.edit` can use the existing edit commands to set b
 /rtp edit customworld survival shape rectangle
 ```
 
-The same fields work with `/rtp edit default`, `/rtp edit permission_group vip survival`, and `/rtp edit location mining_zone` when the relevant setup exists and is enabled. Run `/rtp info world survival` or `/rtp info player <player_name>` to inspect the applicable settings; rectangle-capable builds report effective bounds.
+The same fields work with `/rtp edit default`, `/rtp edit permission_group vip survival`, and `/rtp edit location mining_zone` when the relevant setup exists and is enabled. Run `/rtp info world survival` or `/rtp info player <player_name>` to inspect the applicable settings; rectangle regions report effective bounds.
 
 For configuration format and settings, see [Config](Config), [Locations](Locations), and [World Setup Types](World-Setup-Types).

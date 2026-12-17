@@ -26,6 +26,6 @@ The console or players with `betterrtp.addon.editor` (default: op) can use these
 - No server files change until the sync command runs.
 - The plugin validates `config.yml`, saves a backup in `editor-backups`, replaces the config, then reloads it. If the reload fails after writing, the new file remains in place and the server reports the error.
 - No MineCentral account or premium subscription is required to edit, download, or synchronize supported configurations.
-- The editor's schema follows stable plugin releases. Newly proposed settings may not appear until a stable release publishes the schema and the website has been rebuilt. For upcoming rectangle support, see [RTP Shapes and Regions](RTP-Shapes-and-Regions).
+- The editor's schema follows stable plugin releases. Newly added settings may not appear until a stable release publishes the schema and the website has been rebuilt. For rectangle settings and examples, see [RTP Shapes and Regions](RTP-Shapes-and-Regions).
 
 See [Config](Config) and [BetterRTP Addons](BetterRTP-Addons) for configuration options.
