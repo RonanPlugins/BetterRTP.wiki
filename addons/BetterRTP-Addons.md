@@ -84,6 +84,8 @@ Available in the BetterRTP Addons 1.8.12 code. Install an Addons build that incl
 
 FloorRipple temporarily shows a wave of fake blocks beneath and around an RTP player. All changes are client-side packets: no actual blocks are placed, destroyed, harvested, or replaced on the server. The original appearance is restored after the wave passes.
 
+Since **BetterRTP Addons 1.8.13**, arrival ripples wait for solid terrain beneath the player, including when `ExtraEffects.YOffset` puts the player in the air. This does not delay the teleport itself. Pending arrival effects are cancelled when the player disconnects, starts another RTP, changes worlds, moves too far away, or the wait expires.
+
 Add `FloorRipple` at the top level of the Addons `config.yml`, not inside `ExtraEffects`:
 
 ```yaml

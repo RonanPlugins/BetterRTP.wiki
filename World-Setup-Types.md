@@ -27,7 +27,7 @@ Set values an RTP attempt will use, these can be used in any Setup Type
 * #### CenterX / CenterZ
   The search center for `square` and `circle`. With `UseWorldBorder: true`, the vanilla world-border center is used.
 * #### Shape
-  The horizontal search shape. `square` (default) uses equal X/Z extents; `circle` uses radial distance. `rectangle` uses independent, absolute X/Z bounds and is available in builds including [PR #276](https://github.com/RonanPlugins/BetterRTP/pull/276). See [RTP Shapes and Regions](RTP-Shapes-and-Regions) for complete examples.
+  The horizontal search shape. `square` (default) uses equal X/Z extents; `circle` uses radial distance. `rectangle` uses independent, absolute X/Z bounds and is supported since **BetterRTP 3.7.3**. See [RTP Shapes and Regions](RTP-Shapes-and-Regions) for complete examples.
 * #### MinX / MaxX / MinZ / MaxZ (rectangle)
   Inclusive, absolute block coordinates, not distances from a center. Only used for `Shape: rectangle`. Each minimum must be less than or equal to its maximum. Negative coordinates are supported, and omitted override coordinates inherit from `Default`. `CenterX`, `CenterZ`, `MinRadius`, and `MaxRadius` do not constrain rectangles.
 * #### MinY

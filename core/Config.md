@@ -25,6 +25,7 @@ Basic plugin settings that can be disabled/changed
 * #### Respect ####
     Enable Plugin hooks to disallow players from teleporting randomly into defined regions.  
     View supported integrations in the [default config.yml](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources/config.yml). Set the matching `Settings.Respect` option to `true` and install the corresponding protection plugin. Examples include `Dominion`, `MinePlots`, `hClaims`, `WorldGuard`, and `HuskClaims`.
+    Since 3.7.3, BetterRTP declares load ordering for MinePlots, HuskTowns, FactionsBridge, and CrashClaim. The `Settings.Respect.hClaims` option recognizes both `hClaims` and the legacy `hClaim` plugin name; keep the configuration key as `hClaims`.
 * #### MaxAttempts ####
     The maximum amount of tries to find a safe location before giving up.  
     May cause performance issues if set above 100!  
@@ -48,7 +49,7 @@ Basic plugin settings that can be disabled/changed
       CancelOnMove: true
     ```
 * #### Queue ####
-    `Queue.Enabled` prepares safe RTP destinations ahead of player requests. It can reduce the time players wait for a search.
+    `Queue.Enabled` prepares safe RTP destinations ahead of player requests. It can reduce the time players wait for a search. Since 3.7.3, queued destinations are filtered against the same effective shape, minimum radius, and world-border bounds as fresh searches, including rectangle regions.
 * #### PreloadRadius ####
     The number of chunks to preload around a safe destination. Larger radii may increase chunk loading work.
 * #### DisableUpdater ###

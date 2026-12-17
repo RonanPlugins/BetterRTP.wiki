@@ -1,6 +1,6 @@
 BetterRTP's horizontal search region controls where the plugin looks for a safe destination. Safety checks, biome restrictions, protected regions, and vertical bounds still apply.
 
-**Availability:** Rectangle support was added in [PR #276](https://github.com/RonanPlugins/BetterRTP/pull/276). Use a build that includes this change for the rectangle examples below; older builds support square and circle only.
+**Availability:** Rectangle regions are supported since **BetterRTP 3.7.3**. Older releases support square and circle only. Existing square/circle configurations do not need to change.
 
 ## Shape overview
 
@@ -29,6 +29,8 @@ Default:
 ```
 
 Change `Shape: circle` to search a circular ring with the same radii. Set `MinRadius: 0` to include the center. The maximum radius must exceed the minimum.
+
+Since 3.7.3, fresh searches and queued destinations share the same shape and world-border bounds. Circle queue checks use radial distance, and square sampling covers the full allowed square ring. Invalid bounds fail the search instead of producing coordinates outside the configured region.
 
 ## Rectangle settings
 

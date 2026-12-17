@@ -18,6 +18,15 @@ This wiki will help how to set up BetterRTP and the premium [Addons](https://www
    * [Web Configuration Editor](Web-Configuration-Editor): Edit, download, or sync plugin configurations
    * [RTP Shapes and Regions](RTP-Shapes-and-Regions): Square, circle, and rectangle configuration examples
 
+## BetterRTP 3.7.3
+
+- Adds [rectangle regions](RTP-Shapes-and-Regions) with independent X/Z bounds for defaults, custom worlds, permission groups, and named locations.
+- Fixes square/circle coordinate sampling and applies consistent shape and world-border checks to queued destinations.
+- Fixes protection-plugin load ordering for MinePlots, HuskTowns, FactionsBridge, and CrashClaim, and recognizes both `hClaims` and the legacy `hClaim` plugin name.
+- Includes rectangle fields in editor schema version 4; the web editor needs the published schema and a website rebuild to expose them.
+
+Separately, BetterRTP Addons 1.8.13 improves [FloorRipple arrival effects](BetterRTP-Addons#floorripple) by waiting for terrain beneath the player. Addons has its own version and JAR.
+
 ## Support
 
 BetterRTP supports Bukkit/Spigot, Paper, and Folia. Use an up-to-date build compatible with your server version. For help diagnosing RTP settings, run `/rtp info` or `/rtp info world <world_name>`. In current builds, log upload actions share information with [mclo.gs](https://mclo.gs) only when an administrator chooses to upload. Review logs before sharing; the upload limit is 5 MiB.
