@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490" role="img" aria-labelledby="title desc">
+  <title id="title">BetterRTP search shapes</title>
+  <desc id="desc">Top-down square and circle regions centered on CenterX and CenterZ, with inner areas excluded by MinRadius. A rectangle uses independent absolute MinX, MaxX, MinZ and MaxZ bounds.</desc>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e2e8f0" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#334155"/></marker>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#0f172a;font-size:14px}.heading{font-size:22px;font-weight:700}.note{fill:#475569;font-size:13px}.bound{stroke:#0369a1;stroke-width:2.5;fill:#bae6fd}.inner{stroke:#9a3412;stroke-width:2;stroke-dasharray:6 4;fill:#fff7ed}.dimension{stroke:#334155;stroke-width:1.3;marker-start:url(#arrow);marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1080" height="490" rx="12" fill="#ffffff"/>
+  <text x="30" y="35" font-size="23" font-weight="700">RTP search regions</text>
+  <text x="30" y="59" class="note">Top-down X/Z view - schematic, not to scale - world-border clipping not shown</text>
+  <g transform="translate(20 80)">
+    <rect width="335" height="335" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="167" y="32" text-anchor="middle" class="heading">Square</text>
+    <rect x="30" y="55" width="275" height="235" fill="url(#grid)"/>
+    <rect x="67" y="75" width="200" height="200" class="bound"/>
+    <rect x="132" y="140" width="70" height="70" class="inner"/>
+    <circle cx="167" cy="175" r="4" fill="#0f172a"/>
+    <path d="M167 175 L267 175" class="dimension"/>
+    <text x="218" y="164" text-anchor="middle" font-size="12">MaxRadius</text>
+    <path d="M167 175 L167 140" class="dimension"/>
+    <path d="M169 149 L205 120" fill="none" stroke="#334155"/>
+    <text x="208" y="118" font-size="12">MinRadius</text>
+    <text x="167" y="305" text-anchor="middle">CenterX / CenterZ = center dot</text>
+    <text x="167" y="325" text-anchor="middle" class="note">Inner square excluded</text>
+  </g>
+  <g transform="translate(372 80)">
+    <rect width="335" height="335" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="167" y="32" text-anchor="middle" class="heading">Circle</text>
+    <rect x="30" y="55" width="275" height="235" fill="url(#grid)"/>
+    <circle cx="167" cy="175" r="100" class="bound"/>
+    <circle cx="167" cy="175" r="35" class="inner"/>
+    <circle cx="167" cy="175" r="4" fill="#0f172a"/>
+    <path d="M167 175 L267 175" class="dimension"/>
+    <text x="218" y="164" text-anchor="middle" font-size="12">MaxRadius</text>
+    <path d="M167 175 L167 140" class="dimension"/>
+    <path d="M169 149 L205 120" fill="none" stroke="#334155"/>
+    <text x="208" y="118" font-size="12">MinRadius</text>
+    <text x="167" y="305" text-anchor="middle">CenterX / CenterZ = center dot</text>
+    <text x="167" y="325" text-anchor="middle" class="note">Inner circle excluded</text>
+  </g>
+  <g transform="translate(724 80)">
+    <rect width="335" height="335" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="167" y="32" text-anchor="middle" class="heading">Rectangle</text>
+    <rect x="30" y="55" width="275" height="235" fill="url(#grid)"/>
+    <rect x="62" y="130" width="230" height="95" class="bound"/>
+    <path d="M119 80 L119 270 M35 177 L307 177" fill="none" stroke="#64748b" stroke-dasharray="3 4"/>
+    <circle cx="119" cy="177" r="4" fill="#0f172a"/>
+    <text x="126" y="196" class="note">0, 0</text>
+    <text x="62" y="116" text-anchor="middle">MinX</text>
+    <text x="292" y="116" text-anchor="middle">MaxX</text>
+    <text x="177" y="149" text-anchor="middle">MinZ</text>
+    <text x="177" y="246" text-anchor="middle">MaxZ</text>
+    <text x="299" y="170" class="note">+X</text>
+    <text x="127" y="269" class="note">+Z</text>
+    <text x="167" y="305" text-anchor="middle">Absolute X/Z coordinates</text>
+    <text x="167" y="325" text-anchor="middle" class="note">Center and radius settings ignored</text>
+  </g>
+  <rect x="30" y="438" width="20" height="16" class="bound"/>
+  <text x="60" y="451">Search region</text>
+  <rect x="215" y="438" width="20" height="16" class="inner"/>
+  <text x="245" y="451">Excluded by MinRadius</text>
+  <text x="30" y="477" class="note">Shading shows where RTP can search; terrain, biomes, protection, and safety checks still determine valid destinations.</text>
+</svg>

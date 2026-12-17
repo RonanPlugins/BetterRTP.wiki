@@ -2,13 +2,19 @@ BetterRTP's horizontal search region controls where the plugin looks for a safe 
 
 **Availability:** Rectangle support was added in [PR #276](https://github.com/RonanPlugins/BetterRTP/pull/276). Use a build that includes this change for the rectangle examples below; older builds support square and circle only.
 
-## Square and circle
+## Shape overview
+
+![Top-down RTP search regions: square and circle have an excluded inner area controlled by MinRadius; rectangle uses absolute MinX, MaxX, MinZ, and MaxZ bounds.](images/rtp-shapes.png)
+
+Blue shading marks the search region. The dashed orange area is excluded by `MinRadius`; set it to `0` to include the center of a square or circle. Rectangles use absolute coordinates and do not need to be centered on the world origin. The diagrams are schematic and show regions before world-border clipping or safety checks.
 
 | Shape | Search area | Settings |
 | --- | --- | --- |
 | `square` | Square centered on X/Z; the minimum radius excludes an inner square. | `CenterX`, `CenterZ`, `MinRadius`, `MaxRadius` |
 | `circle` | Circle centered on X/Z; the minimum radius excludes an inner circle. | `CenterX`, `CenterZ`, `MinRadius`, `MaxRadius` |
 | `rectangle` | Independent horizontal limits, including asymmetrical or long, narrow regions. | `MinX`, `MaxX`, `MinZ`, `MaxZ` |
+
+## Square and circle
 
 A conventional square region in `config.yml`:
 
