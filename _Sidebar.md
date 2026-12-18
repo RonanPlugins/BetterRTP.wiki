@@ -11,6 +11,7 @@
 ## Resources ##
    * [Permissions](Permissions)
    * [World Setup Types](World-Setup-Types)
+   * [RTP Player Command](RTP-Player-Command)
    * [RTP Shapes and Regions](RTP-Shapes-and-Regions)
    * [Web Configuration Editor](Web-Configuration-Editor)
    * [Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources)

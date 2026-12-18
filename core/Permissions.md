@@ -64,6 +64,7 @@ Additional permissions:
 
 | Permission | Description |
 | --- | --- |
+| `betterrtp.player.override` | Use the one-request region options of the [RTP player command](RTP-Player-Command) (default: op; also requires `betterrtp.player`). Requires a build containing PR #279. |
 | `betterrtp.location` | Use `/rtp location <name>`. |
 | `betterrtp.location.<location_name>` | Use a named location when `RequirePermission` is enabled. |
 | `betterrtp.bypass.location` | Bypass the `UseLocationsInSameWorld` restriction. |
