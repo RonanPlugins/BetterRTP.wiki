@@ -40,7 +40,22 @@ Basic plugin settings that can be disabled/changed
         Time: 60 #In seconds
         PerWorld: false #Cooldowns handled only for each world? If disabled, player cannot rtp in another world until cooldown has passed
     ```
-  In builds containing [PR #282](https://github.com/RonanPlugins/BetterRTP/pull/282), `Limit` replaces `LockAfter` and supports rolling or lifetime quotas independently of ordinary cooldowns. See [RTP Usage Limits](RTP-Usage-Limits) for setup, migration, cross-world permission examples, and `/rtp resetlimit`.
+  The example above applies to older builds. In builds containing [PR #282](https://github.com/RonanPlugins/BetterRTP/pull/282), `LockAfter` migrates to the separate `Settings.Limit` feature.
+* #### Limit ####
+  Usage quotas are disabled by default and independent of ordinary cooldowns. For example, the following permits three RTPs in a rolling 24-hour window without a normal cooldown:
+  ```yaml
+  Settings:
+    Cooldown:
+      Enabled: false
+      Time: 60
+      PerWorld: false
+    Limit:
+      Enabled: true
+      Amount: 3
+      Time: 86400
+      PerWorld: false
+  ```
+  Set `Limit.Time: 0` for a lifetime allowance, `Amount: 0` for an unlimited default, or `PerWorld: true` for separate destination counts. See [RTP Usage Limits](RTP-Usage-Limits) for migration, cross-world permissions, and `/rtp resetlimit`.
 * #### Delay ####
     Delay time someone types /rtp, to actually start rtp'ing  
     ```yaml

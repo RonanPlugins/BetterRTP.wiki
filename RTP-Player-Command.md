@@ -41,11 +41,13 @@ Named options affect only this teleport; they do not edit YAML, change future RT
 | --- | --- |
 | `NODELAY` | Skip the teleport delay. |
 | `NOCOOLDOWN` | Do not apply a new cooldown. |
-| `IGNORECOOLDOWN` | Ignore an existing cooldown. |
+| `IGNORECOOLDOWN` | Ignore an existing ordinary cooldown. |
+| `NOLIMIT` | Do not consume a usage quota slot (still checks the quota). Requires PR #282. |
+| `IGNORELIMIT` | Ignore the usage quota check (still consumes a slot on success). Requires PR #282. |
 | `IGNOREMONEY` | Skip the money check and charge. |
 | `IGNOREHUNGER` | Skip the hunger check and charge. |
 
-`NOCOOLDOWN` alone does not bypass an existing cooldown. Combine it with `IGNORECOOLDOWN` when both are desired.
+`NOCOOLDOWN` alone does not bypass an existing cooldown. Combine it with `IGNORECOOLDOWN` when both are desired. In builds containing [PR #282](https://github.com/RonanPlugins/BetterRTP/pull/282), both flags affect only the ordinary cooldown. Use `NOLIMIT IGNORELIMIT` to skip both quota accounting and the quota check. See [RTP Usage Limits](RTP-Usage-Limits).
 
 ## Configuration precedence and scenarios
 
@@ -92,7 +94,7 @@ If Alex has an applicable permission group for the destination world, BetterRTP 
 /rtp player Alex world rad=500 NOCOOLDOWN IGNORECOOLDOWN IGNOREMONEY
 ```
 
-The first skips delay only. The second ignores an existing cooldown, applies no new one and does not charge money. Other conditions still apply.
+The first skips delay only. The second ignores an existing cooldown, applies no new one and does not charge money. Usage quotas (PR #282) and other conditions still apply.
 
 ### 4. Existing rectangle
 

@@ -25,6 +25,17 @@ List of all available placeholders, change all `<world_name>` to the world name 
 - `betterrtp_price`: Get the price of rtping in current world
 - `betterrtp_price_<world_name>`: Get the price of rtping in specified world
 
+### RTP usage limit placeholders
+
+Requires a build containing [PR #282](https://github.com/RonanPlugins/BetterRTP/pull/282). See [RTP Usage Limits](RTP-Usage-Limits).
+
+- `betterrtp_limitwait`: Remaining usage-quota wait in the current world (infinite if lifetime quota is exhausted).
+- `betterrtp_limitwait_<world_name>`: Remaining quota wait for the specified destination.
+- `betterrtp_canrtplimit`: Whether quota permits RTP in the current world.
+- `betterrtp_canrtplimit_<world_name>`: Whether quota permits RTP in the specified destination.
+
+The existing cooldown availability placeholders remain combined with quota restrictions for compatibility; these new placeholders isolate the quota. When limits are disabled or the player has `betterrtp.bypass.limit`, the quota-only placeholders report availability. `betterrtp_count` remains the lifetime statistic, not a quota counter.
+
 ---
 ### Config ###
 Editable characteristics of placeholders in the `placeholders.yml` file

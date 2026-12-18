@@ -73,6 +73,9 @@ Additional permissions:
 | `betterrtp.limit.<amount>` | Override the configured RTP quota amount using the player's current effective permissions. Zero means unlimited. Requires a build containing PR #282. |
 | `betterrtp.limit.<world>.<amount>` | Override the RTP quota amount for an explicit destination world. Grant without a permission-plugin world context for cross-world RTP. Takes priority over generic quota permissions. Requires a build containing PR #282. |
 | `betterrtp.resetlimit` | Reset a player's RTP usage limit with `/rtp resetlimit <player/uuid> [world]` (default: op; also requires `betterrtp.use`). Preserves ordinary cooldowns and lifetime statistics. Requires a build containing PR #282. |
+| `betterrtp.bypass.limit` | Bypass quota checking and quota consumption without bypassing the ordinary cooldown. Requires a build containing PR #282. |
+
+In builds containing PR #282, `betterrtp.bypass.cooldown` bypasses the ordinary cooldown only. `betterrtp.bypass.*` grants both bypasses. Numeric limit overrides are active only when `Settings.Limit.Enabled: true`.
 
 See [RTP Usage Limits](RTP-Usage-Limits) for permission priority, independent world counts, reset examples, and offline UUID support.
 
