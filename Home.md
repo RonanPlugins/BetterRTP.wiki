@@ -14,6 +14,7 @@ This wiki will help how to set up BetterRTP and the premium [Addons](https://www
    * [World Setup Types](World-Setup-Types): List of editable values for each RTP configuration
    * [RTP Player Command](RTP-Player-Command): Temporary radius, center, shape, and flag options for teleports
    * [Permissions](Permissions): View the full list of permissions
+   * [RTP Usage Limits](RTP-Usage-Limits): Rolling quotas, per-world counts, permission overrides and administrative resets
    * [Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTP-Core/src/main/resources): View default BetterRTP configuration files
    * [Addons Config Files](https://github.com/RonanPlugins/BetterRTP/tree/master/BetterRTPAddons/src/main/resources): View default BetterRTP Addons configuration files
    * [Web Configuration Editor](Web-Configuration-Editor): Edit, download, or sync plugin configurations

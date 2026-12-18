@@ -10,6 +10,7 @@
 ***
 ## Resources ##
    * [Permissions](Permissions)
+   * [RTP Usage Limits](RTP-Usage-Limits)
    * [World Setup Types](World-Setup-Types)
    * [RTP Player Command](RTP-Player-Command)
    * [RTP Shapes and Regions](RTP-Shapes-and-Regions)
